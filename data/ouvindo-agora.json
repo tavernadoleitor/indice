@@ -156,12 +156,6 @@
     "capitulo": "51min ouvidos"
   },
   {
-    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
-    "usuario": "Ouvinte",
-    "progresso": 59,
-    "capitulo": "15h 54min ouvidos"
-  },
-  {
     "id": "8b2d5f0a-a02c-40fe-b3d0-b62d0f33cca3",
     "usuario": "Ouvinte",
     "progresso": 26,
@@ -236,7 +230,19 @@
   {
     "id": "07e846b5-729e-44ed-9cd2-dee60eef5627",
     "usuario": "pa.isabelamuller",
-    "progresso": 89,
-    "capitulo": "24h 54min ouvidos"
+    "progresso": 93,
+    "capitulo": "25h 54min ouvidos"
+  },
+  {
+    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
+    "usuario": "pa.JessicaStein",
+    "progresso": 60,
+    "capitulo": "16h 18min ouvidos"
+  },
+  {
+    "id": "a18c934d-36ff-4370-9353-1c3110e9af13",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "0min ouvidos"
   }
 ]
