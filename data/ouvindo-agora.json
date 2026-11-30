@@ -110,8 +110,8 @@
   {
     "id": "c7b6710d-f13d-4b07-a9af-797a54784bbd",
     "usuario": "Ouvinte",
-    "progresso": 56,
-    "capitulo": "11h 16min ouvidos"
+    "progresso": 57,
+    "capitulo": "11h 21min ouvidos"
   },
   {
     "id": "aeee4baa-fe5d-4298-826b-27f4fab99f38",
@@ -176,8 +176,8 @@
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "Ouvinte",
-    "progresso": 17,
-    "capitulo": "2h 03min ouvidos"
+    "progresso": 18,
+    "capitulo": "2h 10min ouvidos"
   },
   {
     "id": "3c0191cc-b204-490e-8831-3ea89666c13b",
@@ -217,13 +217,13 @@
   },
   {
     "id": "e7a3cd58-4bd5-4885-a60c-72e984ec736d",
-    "usuario": "bt.teste",
+    "usuario": "Ouvinte",
     "progresso": 26,
     "capitulo": "5h 44min ouvidos"
   },
   {
     "id": "9e9c6e8c-850f-4e07-9926-54119868b0e8",
-    "usuario": "bt.teste",
+    "usuario": "Ouvinte",
     "progresso": 33,
     "capitulo": "2h 53min ouvidos"
   },
@@ -235,7 +235,7 @@
   },
   {
     "id": "ef150fdb-33b7-410a-9c76-c2139b4b425b",
-    "usuario": "bt.teste",
+    "usuario": "Ouvinte",
     "progresso": 5,
     "capitulo": "2h 00min ouvidos"
   },
@@ -247,9 +247,9 @@
   },
   {
     "id": "ab9a74dc-0286-42fa-9ded-d16b97c8d547",
-    "usuario": "Ouvinte",
+    "usuario": "pa.fernandokugi",
     "progresso": 43,
-    "capitulo": "21h 17min ouvidos"
+    "capitulo": "21h 20min ouvidos"
   },
   {
     "id": "56f90182-533a-484d-90c8-602664b580cf",
@@ -264,12 +264,6 @@
     "capitulo": "12h 26min ouvidos"
   },
   {
-    "id": "f9d63c37-6729-4cf7-bb49-1aa93ee9db07",
-    "usuario": "yt.teste",
-    "progresso": 24,
-    "capitulo": "5h 33min ouvidos"
-  },
-  {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
     "usuario": "Ouvinte",
     "progresso": 70,
@@ -280,5 +274,17 @@
     "usuario": "yt.teste",
     "progresso": 78,
     "capitulo": "8h 10min ouvidos"
+  },
+  {
+    "id": "f9d63c37-6729-4cf7-bb49-1aa93ee9db07",
+    "usuario": "yt.teste",
+    "progresso": 25,
+    "capitulo": "5h 47min ouvidos"
+  },
+  {
+    "id": "9f7a7364-8342-4842-9f18-909728ec881a",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "0min ouvidos"
   }
 ]
