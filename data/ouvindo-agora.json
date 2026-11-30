@@ -19,7 +19,7 @@
   },
   {
     "id": "84e7d108-0392-49ac-bcda-aae1437fc87d",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 95,
     "capitulo": "7h 03min ouvidos"
   },
@@ -31,7 +31,7 @@
   },
   {
     "id": "6e4ade7c-fd62-4c1e-a3b4-f94dd2148de7",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 69,
     "capitulo": "7h 23min ouvidos"
   },
@@ -121,7 +121,7 @@
   },
   {
     "id": "8b2d5f0a-a02c-40fe-b3d0-b62d0f33cca3",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 26,
     "capitulo": "5h 12min ouvidos"
   },
@@ -181,7 +181,7 @@
   },
   {
     "id": "6fcc4738-a065-4a64-8f6c-f3a70aa8459a",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 23,
     "capitulo": "1h 53min ouvidos"
   },
@@ -211,7 +211,7 @@
   },
   {
     "id": "b2880789-895e-4b28-864c-900aebf59ee7",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 60,
     "capitulo": "6h 19min ouvidos"
   },
@@ -223,7 +223,7 @@
   },
   {
     "id": "8b2d5f0a-a02c-40fe-b3d0-b62d0f33cca3",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 26,
     "capitulo": "5h 12min ouvidos"
   },
@@ -247,13 +247,13 @@
   },
   {
     "id": "a422471c-0f90-4d99-8205-9fb0fd82be8a",
-    "usuario": "yt.teste",
-    "progresso": 21,
-    "capitulo": "5h 18min ouvidos"
+    "usuario": "Ouvinte",
+    "progresso": 24,
+    "capitulo": "6h 04min ouvidos"
   },
   {
     "id": "1d5026be-a6b1-4f2e-aff8-cd648835db7a",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
@@ -271,8 +271,20 @@
   },
   {
     "id": "71c0a1f7-82fc-40b9-9eee-a7e57511236f",
-    "usuario": "bt.Barbaratoff",
-    "progresso": 14,
-    "capitulo": "1h 40min ouvidos"
+    "usuario": "Ouvinte",
+    "progresso": 33,
+    "capitulo": "3h 56min ouvidos"
+  },
+  {
+    "id": "20eeb7db-f989-4a6a-abd8-90703c75c168",
+    "usuario": "Ouvinte",
+    "progresso": 3,
+    "capitulo": "17min ouvidos"
+  },
+  {
+    "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
+    "usuario": "giovana",
+    "progresso": 7,
+    "capitulo": "3h 06min ouvidos"
   }
 ]
