@@ -266,19 +266,13 @@
   {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "Ouvinte",
-    "progresso": 6,
-    "capitulo": "33min ouvidos"
+    "progresso": 7,
+    "capitulo": "38min ouvidos"
   },
   {
     "id": "43ac4c35-87e6-49e9-9283-1dd3c46bf0b7",
     "usuario": "Ouvinte",
     "progresso": 2,
     "capitulo": "13min ouvidos"
-  },
-  {
-    "id": "8d7f1f36-45f7-4864-b4ce-148613cffb9a",
-    "usuario": "Ouvinte",
-    "progresso": 79,
-    "capitulo": "1h 11min ouvidos"
   }
 ]
