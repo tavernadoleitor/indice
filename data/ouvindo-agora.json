@@ -246,12 +246,6 @@
     "capitulo": "2h 17min ouvidos"
   },
   {
-    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
-    "usuario": "Ouvinte",
-    "progresso": 77,
-    "capitulo": "20h 52min ouvidos"
-  },
-  {
     "id": "5c919532-2eab-428c-9db3-ab67062cb03c",
     "usuario": "Ouvinte",
     "progresso": 19,
@@ -310,5 +304,11 @@
     "usuario": "Ouvinte",
     "progresso": 9,
     "capitulo": "3h 20min ouvidos"
+  },
+  {
+    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
+    "usuario": "bt.lagaresgisele",
+    "progresso": 77,
+    "capitulo": "20h 54min ouvidos"
   }
 ]
