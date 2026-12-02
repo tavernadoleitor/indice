@@ -117,7 +117,7 @@
     "id": "aae32722-31e1-4cd1-b602-73d5336b18a9",
     "usuario": "pa.teste2",
     "progresso": 53,
-    "capitulo": "12h 53min ouvidos"
+    "capitulo": "12h 58min ouvidos"
   },
   {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
@@ -142,12 +142,6 @@
     "usuario": "pa.teste2",
     "progresso": 80,
     "capitulo": "12h 38min ouvidos"
-  },
-  {
-    "id": "f9d63c37-6729-4cf7-bb49-1aa93ee9db07",
-    "usuario": "yt.teste",
-    "progresso": 0,
-    "capitulo": "0min ouvidos"
   },
   {
     "id": "1a1e654a-5028-4193-adce-fc26545543b2",
@@ -207,25 +201,19 @@
     "id": "56f90182-533a-484d-90c8-602664b580cf",
     "usuario": "pa.teste2",
     "progresso": 93,
-    "capitulo": "14h 41min ouvidos"
-  },
-  {
-    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
-    "usuario": "Ouvinte",
-    "progresso": 84,
-    "capitulo": "22h 41min ouvidos"
+    "capitulo": "14h 44min ouvidos"
   },
   {
     "id": "e56cb22f-ae56-45e6-b7c4-b05cb38cfff9",
     "usuario": "yt.teste",
-    "progresso": 28,
-    "capitulo": "3h 06min ouvidos"
+    "progresso": 29,
+    "capitulo": "3h 14min ouvidos"
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "Ouvinte",
-    "progresso": 48,
-    "capitulo": "5h 55min ouvidos"
+    "progresso": 49,
+    "capitulo": "6h 00min ouvidos"
   },
   {
     "id": "477e8a47-e2ba-40c6-97b6-4918b47ef293",
@@ -236,8 +224,8 @@
   {
     "id": "f9d63c37-6729-4cf7-bb49-1aa93ee9db07",
     "usuario": "yt.teste",
-    "progresso": 93,
-    "capitulo": "21h 24min ouvidos"
+    "progresso": 92,
+    "capitulo": "21h 17min ouvidos"
   },
   {
     "id": "ee0f8d2a-de17-4b2e-9ea0-c0d0e0c24c9e",
@@ -250,5 +238,17 @@
     "usuario": "yt.teste",
     "progresso": 87,
     "capitulo": "9h 05min ouvidos"
+  },
+  {
+    "id": "69dc1881-258b-4724-8ffc-dd1349e4c696",
+    "usuario": "yt.teste",
+    "progresso": 18,
+    "capitulo": "2h 22min ouvidos"
+  },
+  {
+    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
+    "usuario": "pa.JessicaStein",
+    "progresso": 84,
+    "capitulo": "22h 47min ouvidos"
   }
 ]
