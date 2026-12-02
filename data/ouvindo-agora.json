@@ -108,12 +108,6 @@
     "capitulo": "Em reproducao"
   },
   {
-    "id": "88f15dab-acd2-477f-91fb-a6e12f6f880e",
-    "usuario": "yt.teste",
-    "progresso": 84,
-    "capitulo": "8h 51min ouvidos"
-  },
-  {
     "id": "8b2d5f0a-a02c-40fe-b3d0-b62d0f33cca3",
     "usuario": "yt.teste",
     "progresso": 51,
@@ -122,8 +116,8 @@
   {
     "id": "aae32722-31e1-4cd1-b602-73d5336b18a9",
     "usuario": "pa.teste2",
-    "progresso": 47,
-    "capitulo": "11h 35min ouvidos"
+    "progresso": 48,
+    "capitulo": "11h 40min ouvidos"
   },
   {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
@@ -193,7 +187,7 @@
   },
   {
     "id": "71c0a1f7-82fc-40b9-9eee-a7e57511236f",
-    "usuario": "bt.Barbaratoff",
+    "usuario": "Ouvinte",
     "progresso": 98,
     "capitulo": "11h 50min ouvidos"
   },
@@ -218,31 +212,43 @@
   {
     "id": "56f90182-533a-484d-90c8-602664b580cf",
     "usuario": "pa.teste2",
-    "progresso": 90,
-    "capitulo": "14h 17min ouvidos"
+    "progresso": 91,
+    "capitulo": "14h 22min ouvidos"
   },
   {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
-    "usuario": "pa.JessicaStein",
+    "usuario": "Ouvinte",
     "progresso": 84,
     "capitulo": "22h 41min ouvidos"
   },
   {
     "id": "e56cb22f-ae56-45e6-b7c4-b05cb38cfff9",
     "usuario": "yt.teste",
-    "progresso": 11,
-    "capitulo": "1h 11min ouvidos"
+    "progresso": 12,
+    "capitulo": "1h 19min ouvidos"
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "Ouvinte",
-    "progresso": 38,
-    "capitulo": "4h 42min ouvidos"
+    "progresso": 39,
+    "capitulo": "4h 47min ouvidos"
   },
   {
     "id": "477e8a47-e2ba-40c6-97b6-4918b47ef293",
     "usuario": "pa.teste2",
     "progresso": 41,
     "capitulo": "11h 25min ouvidos"
+  },
+  {
+    "id": "88f15dab-acd2-477f-91fb-a6e12f6f880e",
+    "usuario": "yt.teste",
+    "progresso": 85,
+    "capitulo": "8h 56min ouvidos"
+  },
+  {
+    "id": "ee0f8d2a-de17-4b2e-9ea0-c0d0e0c24c9e",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "0min ouvidos"
   }
 ]
