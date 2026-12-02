@@ -226,5 +226,11 @@
     "usuario": "Ouvinte",
     "progresso": 4,
     "capitulo": "20min ouvidos"
+  },
+  {
+    "id": "2ad355f1-35ba-4edc-8291-f384cf225d8c",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "0min ouvidos"
   }
 ]
