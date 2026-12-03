@@ -96,12 +96,6 @@
     "capitulo": "10h 06min ouvidos"
   },
   {
-    "id": "e7024261-c9e7-4478-9b79-aa4c5ee1dfbc",
-    "usuario": "Ouvinte",
-    "progresso": 4,
-    "capitulo": "31min ouvidos"
-  },
-  {
     "id": "56f90182-533a-484d-90c8-602664b580cf",
     "usuario": "Ouvinte",
     "progresso": 80,
@@ -268,5 +262,17 @@
     "usuario": "Ouvinte",
     "progresso": 36,
     "capitulo": "4h 30min ouvidos"
+  },
+  {
+    "id": "5a9d95de-75eb-4be3-ac31-ce66161a3614",
+    "usuario": "yt.teste",
+    "progresso": 16,
+    "capitulo": "1h 01min ouvidos"
+  },
+  {
+    "id": "e7024261-c9e7-4478-9b79-aa4c5ee1dfbc",
+    "usuario": "bt.DiegoMartins",
+    "progresso": 4,
+    "capitulo": "31min ouvidos"
   }
 ]
