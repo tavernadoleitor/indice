@@ -80,8 +80,8 @@
   {
     "id": "e7024261-c9e7-4478-9b79-aa4c5ee1dfbc",
     "usuario": "Ouvinte",
-    "progresso": 44,
-    "capitulo": "5h 09min ouvidos"
+    "progresso": 45,
+    "capitulo": "5h 13min ouvidos"
   },
   {
     "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
@@ -105,7 +105,7 @@
     "id": "aae32722-31e1-4cd1-b602-73d5336b18a9",
     "usuario": "pa.teste2",
     "progresso": 81,
-    "capitulo": "19h 50min ouvidos"
+    "capitulo": "19h 54min ouvidos"
   },
   {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
@@ -128,8 +128,8 @@
   {
     "id": "7ef5ded6-03cf-44b0-8681-64f780b9e9de",
     "usuario": "yt.teste",
-    "progresso": 63,
-    "capitulo": "7h 03min ouvidos"
+    "progresso": 64,
+    "capitulo": "7h 10min ouvidos"
   },
   {
     "id": "6bf692de-85a3-435a-91f5-22f1aff6b171",
@@ -146,8 +146,8 @@
   {
     "id": "ab9a74dc-0286-42fa-9ded-d16b97c8d547",
     "usuario": "pa.fernandokugi",
-    "progresso": 80,
-    "capitulo": "39h 58min ouvidos"
+    "progresso": 81,
+    "capitulo": "40h 06min ouvidos"
   },
   {
     "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
@@ -212,14 +212,14 @@
   {
     "id": "8d7f1f36-45f7-4864-b4ce-148613cffb9a",
     "usuario": "pa.isabelamuller",
-    "progresso": 81,
-    "capitulo": "1h 12min ouvidos"
+    "progresso": 86,
+    "capitulo": "1h 17min ouvidos"
   },
   {
     "id": "c40d8218-7717-4082-a78c-f5a7a7e67a62",
     "usuario": "yt.teste",
     "progresso": 4,
-    "capitulo": "32min ouvidos"
+    "capitulo": "36min ouvidos"
   },
   {
     "id": "ca34ddba-46aa-49e6-ad1d-f263e531e93b",
@@ -230,19 +230,25 @@
   {
     "id": "f9d63c37-6729-4cf7-bb49-1aa93ee9db07",
     "usuario": "yt.teste",
-    "progresso": 93,
-    "capitulo": "21h 22min ouvidos"
+    "progresso": 94,
+    "capitulo": "21h 36min ouvidos"
   },
   {
     "id": "c75e2100-1b3e-40d8-a127-8f86ef82dc2d",
     "usuario": "pa.teste2",
-    "progresso": 7,
-    "capitulo": "48min ouvidos"
+    "progresso": 8,
+    "capitulo": "57min ouvidos"
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "Ouvinte",
-    "progresso": 76,
-    "capitulo": "9h 19min ouvidos"
+    "progresso": 77,
+    "capitulo": "9h 21min ouvidos"
+  },
+  {
+    "id": "d6816d2d-8ae9-484f-af39-6ca7b80458c1",
+    "usuario": "IsabellaF",
+    "progresso": 17,
+    "capitulo": "1h 37min ouvidos"
   }
 ]
