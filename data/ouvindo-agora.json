@@ -81,7 +81,7 @@
     "id": "e7024261-c9e7-4478-9b79-aa4c5ee1dfbc",
     "usuario": "Ouvinte",
     "progresso": 52,
-    "capitulo": "6h 02min ouvidos"
+    "capitulo": "6h 03min ouvidos"
   },
   {
     "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
@@ -128,8 +128,8 @@
   {
     "id": "6bf692de-85a3-435a-91f5-22f1aff6b171",
     "usuario": "Ouvinte",
-    "progresso": 10,
-    "capitulo": "32min ouvidos"
+    "progresso": 12,
+    "capitulo": "38min ouvidos"
   },
   {
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
@@ -200,20 +200,20 @@
   {
     "id": "d6816d2d-8ae9-484f-af39-6ca7b80458c1",
     "usuario": "IsabellaF",
-    "progresso": 21,
-    "capitulo": "1h 59min ouvidos"
+    "progresso": 22,
+    "capitulo": "2h 06min ouvidos"
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "Ouvinte",
-    "progresso": 87,
-    "capitulo": "10h 41min ouvidos"
+    "progresso": 88,
+    "capitulo": "10h 46min ouvidos"
   },
   {
     "id": "c7b6710d-f13d-4b07-a9af-797a54784bbd",
     "usuario": "pa.teste2",
     "progresso": 84,
-    "capitulo": "16h 43min ouvidos"
+    "capitulo": "16h 50min ouvidos"
   },
   {
     "id": "c40d8218-7717-4082-a78c-f5a7a7e67a62",
@@ -236,25 +236,25 @@
   {
     "id": "722ece5e-6c4b-4730-94cf-b33caabe16ee",
     "usuario": "yt.teste",
-    "progresso": 21,
-    "capitulo": "2h 57min ouvidos"
+    "progresso": 22,
+    "capitulo": "3h 12min ouvidos"
   },
   {
     "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
-    "usuario": "pa.fabioax",
+    "usuario": "Ouvinte",
     "progresso": 46,
-    "capitulo": "15h 11min ouvidos"
+    "capitulo": "15h 12min ouvidos"
   },
   {
     "id": "01e3742b-7983-46ff-bfd7-cbfa1b4abcc2",
     "usuario": "pa.teste2",
-    "progresso": 7,
-    "capitulo": "1h 10min ouvidos"
+    "progresso": 8,
+    "capitulo": "1h 20min ouvidos"
   },
   {
     "id": "7ef5ded6-03cf-44b0-8681-64f780b9e9de",
     "usuario": "yt.teste",
-    "progresso": 85,
-    "capitulo": "9h 34min ouvidos"
+    "progresso": 87,
+    "capitulo": "9h 41min ouvidos"
   }
 ]
