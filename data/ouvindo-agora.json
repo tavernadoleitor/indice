@@ -229,20 +229,20 @@
   },
   {
     "id": "839f3b16-1bd1-4d21-a0cd-f81c237f0a15",
-    "usuario": "bt.Barbaratoff",
+    "usuario": "Ouvinte",
     "progresso": 6,
-    "capitulo": "44min ouvidos"
-  },
-  {
-    "id": "722ece5e-6c4b-4730-94cf-b33caabe16ee",
-    "usuario": "yt.teste",
-    "progresso": 72,
-    "capitulo": "10h 19min ouvidos"
+    "capitulo": "45min ouvidos"
   },
   {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
     "usuario": "bt.lagaresgisele",
     "progresso": 89,
-    "capitulo": "24h 10min ouvidos"
+    "capitulo": "24h 15min ouvidos"
+  },
+  {
+    "id": "722ece5e-6c4b-4730-94cf-b33caabe16ee",
+    "usuario": "yt.teste",
+    "progresso": 74,
+    "capitulo": "10h 33min ouvidos"
   }
 ]
