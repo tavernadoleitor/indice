@@ -204,12 +204,6 @@
     "capitulo": "1h 45min ouvidos"
   },
   {
-    "id": "e7024261-c9e7-4478-9b79-aa4c5ee1dfbc",
-    "usuario": "Ouvinte",
-    "progresso": 63,
-    "capitulo": "7h 16min ouvidos"
-  },
-  {
     "id": "ef150fdb-33b7-410a-9c76-c2139b4b425b",
     "usuario": "Ouvinte",
     "progresso": 14,
@@ -250,5 +244,11 @@
     "usuario": "Ouvinte",
     "progresso": 71,
     "capitulo": "10h 06min ouvidos"
+  },
+  {
+    "id": "e7024261-c9e7-4478-9b79-aa4c5ee1dfbc",
+    "usuario": "bt.DiegoMartins",
+    "progresso": 63,
+    "capitulo": "7h 17min ouvidos"
   }
 ]
