@@ -93,7 +93,7 @@
     "id": "aae32722-31e1-4cd1-b602-73d5336b18a9",
     "usuario": "pa.teste2",
     "progresso": 90,
-    "capitulo": "22h 03min ouvidos"
+    "capitulo": "22h 08min ouvidos"
   },
   {
     "id": "68ca5760-80e3-4f2e-bec8-e16ccf5480ea",
@@ -152,8 +152,8 @@
   {
     "id": "50b92410-ce76-49c0-8912-2b166276f756",
     "usuario": "bt.Barbaratoff",
-    "progresso": 88,
-    "capitulo": "11h 09min ouvidos"
+    "progresso": 89,
+    "capitulo": "11h 14min ouvidos"
   },
   {
     "id": "9094c8f1-f423-4fe9-86ab-7728a17d3d28",
@@ -176,8 +176,8 @@
   {
     "id": "2ad355f1-35ba-4edc-8291-f384cf225d8c",
     "usuario": "Ouvinte",
-    "progresso": 69,
-    "capitulo": "2h 57min ouvidos"
+    "progresso": 71,
+    "capitulo": "3h 02min ouvidos"
   },
   {
     "id": "722ece5e-6c4b-4730-94cf-b33caabe16ee",
@@ -194,8 +194,8 @@
   {
     "id": "69dc1881-258b-4724-8ffc-dd1349e4c696",
     "usuario": "yt.teste",
-    "progresso": 71,
-    "capitulo": "9h 35min ouvidos"
+    "progresso": 72,
+    "capitulo": "9h 41min ouvidos"
   },
   {
     "id": "b2880789-895e-4b28-864c-900aebf59ee7",
@@ -206,8 +206,8 @@
   {
     "id": "82e49613-3b7c-4ce6-a98a-efa1ba182619",
     "usuario": "Ouvinte",
-    "progresso": 13,
-    "capitulo": "43min ouvidos"
+    "progresso": 15,
+    "capitulo": "48min ouvidos"
   },
   {
     "id": "9e9c6e8c-850f-4e07-9926-54119868b0e8",
@@ -224,19 +224,19 @@
   {
     "id": "16a56e52-6039-4f08-a00f-bcad82163ca4",
     "usuario": "yt.teste",
-    "progresso": 56,
-    "capitulo": "7h 15min ouvidos"
+    "progresso": 57,
+    "capitulo": "7h 20min ouvidos"
   },
   {
     "id": "8c635836-0414-413e-b9da-88310a08f856",
-    "usuario": "pa.valte",
-    "progresso": 50,
-    "capitulo": "11h 40min ouvidos"
+    "usuario": "Ouvinte",
+    "progresso": 51,
+    "capitulo": "11h 45min ouvidos"
   },
   {
     "id": "1b91a632-52b3-47b4-861a-7b98ca80e4d4",
-    "usuario": "bx.brunof",
-    "progresso": 11,
-    "capitulo": "1h 45min ouvidos"
+    "usuario": "Ouvinte",
+    "progresso": 12,
+    "capitulo": "1h 50min ouvidos"
   }
 ]
