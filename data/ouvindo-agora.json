@@ -110,8 +110,8 @@
   {
     "id": "9094c8f1-f423-4fe9-86ab-7728a17d3d28",
     "usuario": "pa.teste2",
-    "progresso": 12,
-    "capitulo": "2h 26min ouvidos"
+    "progresso": 13,
+    "capitulo": "2h 32min ouvidos"
   },
   {
     "id": "ab9a74dc-0286-42fa-9ded-d16b97c8d547",
@@ -199,9 +199,9 @@
   },
   {
     "id": "839f3b16-1bd1-4d21-a0cd-f81c237f0a15",
-    "usuario": "Ouvinte",
+    "usuario": "bt.Barbaratoff",
     "progresso": 20,
-    "capitulo": "2h 28min ouvidos"
+    "capitulo": "2h 32min ouvidos"
   },
   {
     "id": "f72edab5-0803-43e6-95fe-f7ba0c2e4219",
@@ -224,14 +224,14 @@
   {
     "id": "c75e2100-1b3e-40d8-a127-8f86ef82dc2d",
     "usuario": "pa.teste2",
-    "progresso": 35,
-    "capitulo": "4h 14min ouvidos"
+    "progresso": 36,
+    "capitulo": "4h 19min ouvidos"
   },
   {
     "id": "722ece5e-6c4b-4730-94cf-b33caabe16ee",
     "usuario": "yt.teste",
-    "progresso": 97,
-    "capitulo": "13h 48min ouvidos"
+    "progresso": 98,
+    "capitulo": "13h 59min ouvidos"
   },
   {
     "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
@@ -248,7 +248,7 @@
   {
     "id": "01e3742b-7983-46ff-bfd7-cbfa1b4abcc2",
     "usuario": "pa.teste2",
-    "progresso": 23,
-    "capitulo": "3h 54min ouvidos"
+    "progresso": 24,
+    "capitulo": "4h 03min ouvidos"
   }
 ]
