@@ -120,12 +120,6 @@
     "capitulo": "5h 52min ouvidos"
   },
   {
-    "id": "01b7c2a9-f8f0-4fe2-8bf2-9be36069a6c2",
-    "usuario": "Ouvinte",
-    "progresso": 0,
-    "capitulo": "Em reproducao"
-  },
-  {
     "id": "7698ddbd-f025-45b1-befa-58edab7e223d",
     "usuario": "Ouvinte",
     "progresso": 14,
@@ -232,5 +226,11 @@
     "usuario": "Ouvinte",
     "progresso": 24,
     "capitulo": "2h 05min ouvidos"
+  },
+  {
+    "id": "01b7c2a9-f8f0-4fe2-8bf2-9be36069a6c2",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "Em reproducao"
   }
 ]
