@@ -123,7 +123,7 @@
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "pa.teste2",
     "progresso": 28,
-    "capitulo": "2h 25min ouvidos"
+    "capitulo": "2h 30min ouvidos"
   },
   {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
@@ -202,5 +202,11 @@
     "usuario": "yt.teste",
     "progresso": 6,
     "capitulo": "45min ouvidos"
+  },
+  {
+    "id": "65f92667-4620-453f-8ce6-9882928a2c02",
+    "usuario": "yt.teste",
+    "progresso": 1,
+    "capitulo": "4min ouvidos"
   }
 ]
