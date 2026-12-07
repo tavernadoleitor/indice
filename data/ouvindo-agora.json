@@ -110,8 +110,8 @@
   {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "pa.teste2",
-    "progresso": 94,
-    "capitulo": "8h 15min ouvidos"
+    "progresso": 95,
+    "capitulo": "8h 20min ouvidos"
   },
   {
     "id": "32415ee8-b1a4-4b28-b223-bbcd7ec88fda",
@@ -171,18 +171,18 @@
     "id": "121b93b9-5bd8-4b13-98df-d20d152b3ba6",
     "usuario": "Ouvinte",
     "progresso": 62,
-    "capitulo": "7h 32min ouvidos"
+    "capitulo": "7h 33min ouvidos"
   },
   {
     "id": "68ca5760-80e3-4f2e-bec8-e16ccf5480ea",
     "usuario": "bt.teste",
-    "progresso": 9,
-    "capitulo": "54min ouvidos"
+    "progresso": 10,
+    "capitulo": "1h 00min ouvidos"
   },
   {
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
     "usuario": "yt.teste",
-    "progresso": 24,
-    "capitulo": "2h 23min ouvidos"
+    "progresso": 25,
+    "capitulo": "2h 28min ouvidos"
   }
 ]
