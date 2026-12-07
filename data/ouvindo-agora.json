@@ -194,8 +194,8 @@
   {
     "id": "16a56e52-6039-4f08-a00f-bcad82163ca4",
     "usuario": "yt.teste",
-    "progresso": 79,
-    "capitulo": "10h 12min ouvidos"
+    "progresso": 80,
+    "capitulo": "10h 18min ouvidos"
   },
   {
     "id": "ab9a74dc-0286-42fa-9ded-d16b97c8d547",
@@ -205,7 +205,7 @@
   },
   {
     "id": "0703296e-84c0-4a72-a98a-82ea99c9cdb6",
-    "usuario": "Ouvinte",
+    "usuario": "bt.guiaguiar",
     "progresso": 24,
     "capitulo": "2h 27min ouvidos"
   },
@@ -219,6 +219,6 @@
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "cur.alana",
     "progresso": 1,
-    "capitulo": "8min ouvidos"
+    "capitulo": "9min ouvidos"
   }
 ]
