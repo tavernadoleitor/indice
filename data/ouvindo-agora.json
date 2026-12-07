@@ -13,7 +13,7 @@
   },
   {
     "id": "9094c8f1-f423-4fe9-86ab-7728a17d3d28",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 51,
     "capitulo": "10h 13min ouvidos"
   },
@@ -67,19 +67,19 @@
   },
   {
     "id": "1e3affdc-7850-4baf-ad55-5e272fc3f3b5",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
   {
     "id": "32415ee8-b1a4-4b28-b223-bbcd7ec88fda",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 21,
     "capitulo": "2h 44min ouvidos"
   },
   {
     "id": "573766f8-45ee-441e-9b0c-3b5dd866f9dd",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
@@ -211,9 +211,9 @@
   },
   {
     "id": "5c919532-2eab-428c-9db3-ab67062cb03c",
-    "usuario": "pa.teste2",
-    "progresso": 9,
-    "capitulo": "37min ouvidos"
+    "usuario": "Ouvinte",
+    "progresso": 10,
+    "capitulo": "39min ouvidos"
   },
   {
     "id": "20eeb7db-f989-4a6a-abd8-90703c75c168",
@@ -261,12 +261,12 @@
     "id": "b14ed8b1-d999-48db-aa09-b7ffc11bf7a3",
     "usuario": "Ouvinte",
     "progresso": 3,
-    "capitulo": "30min ouvidos"
+    "capitulo": "35min ouvidos"
   },
   {
     "id": "ab1cd1fe-d78c-436f-9702-6faa8552e47e",
     "usuario": "Pa.julianaconeglian",
-    "progresso": 8,
-    "capitulo": "1h 23min ouvidos"
+    "progresso": 9,
+    "capitulo": "1h 28min ouvidos"
   }
 ]
