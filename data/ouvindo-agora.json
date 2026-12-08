@@ -7,7 +7,7 @@
   },
   {
     "id": "9094c8f1-f423-4fe9-86ab-7728a17d3d28",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 51,
     "capitulo": "10h 13min ouvidos"
   },
@@ -61,19 +61,19 @@
   },
   {
     "id": "1e3affdc-7850-4baf-ad55-5e272fc3f3b5",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
   {
     "id": "32415ee8-b1a4-4b28-b223-bbcd7ec88fda",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 21,
     "capitulo": "2h 44min ouvidos"
   },
   {
     "id": "573766f8-45ee-441e-9b0c-3b5dd866f9dd",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
@@ -175,9 +175,9 @@
   },
   {
     "id": "5c919532-2eab-428c-9db3-ab67062cb03c",
-    "usuario": "Ouvinte",
-    "progresso": 15,
-    "capitulo": "58min ouvidos"
+    "usuario": "pa.teste2",
+    "progresso": 16,
+    "capitulo": "1h 02min ouvidos"
   },
   {
     "id": "20eeb7db-f989-4a6a-abd8-90703c75c168",
@@ -207,7 +207,7 @@
     "id": "b14ed8b1-d999-48db-aa09-b7ffc11bf7a3",
     "usuario": "Ouvinte",
     "progresso": 8,
-    "capitulo": "1h 32min ouvidos"
+    "capitulo": "1h 37min ouvidos"
   },
   {
     "id": "ab1cd1fe-d78c-436f-9702-6faa8552e47e",
@@ -247,7 +247,7 @@
   },
   {
     "id": "47ccfb34-4754-494e-9ad1-79e1e26f1e33",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 3,
     "capitulo": "21min ouvidos"
   },
@@ -259,7 +259,7 @@
   },
   {
     "id": "1744da46-50a6-4df4-949d-b2076cedac02",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 0,
     "capitulo": "0min ouvidos"
   },
@@ -279,12 +279,12 @@
     "id": "e6f84546-b822-4108-b73f-4e7d07e773e7",
     "usuario": "Ouvinte",
     "progresso": 79,
-    "capitulo": "12h 42min ouvidos"
+    "capitulo": "12h 48min ouvidos"
   },
   {
     "id": "d721597e-8272-44a5-bb1f-13b24d8cc015",
     "usuario": "bt.Barbaratoff",
-    "progresso": 33,
-    "capitulo": "2h 09min ouvidos"
+    "progresso": 35,
+    "capitulo": "2h 14min ouvidos"
   }
 ]
