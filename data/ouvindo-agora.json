@@ -18,12 +18,6 @@
     "capitulo": "0min ouvidos"
   },
   {
-    "id": "01625bb6-e180-47a0-945e-9d553f83bee7",
-    "usuario": "Ouvinte",
-    "progresso": 42,
-    "capitulo": "11h 14min ouvidos"
-  },
-  {
     "id": "1e3affdc-7850-4baf-ad55-5e272fc3f3b5",
     "usuario": "Ouvinte",
     "progresso": 0,
@@ -157,7 +151,7 @@
   },
   {
     "id": "68ca5760-80e3-4f2e-bec8-e16ccf5480ea",
-    "usuario": "bt.teste",
+    "usuario": "Ouvinte",
     "progresso": 18,
     "capitulo": "1h 45min ouvidos"
   },
@@ -169,7 +163,7 @@
   },
   {
     "id": "3c0191cc-b204-490e-8831-3ea89666c13b",
-    "usuario": "bt.teste",
+    "usuario": "Ouvinte",
     "progresso": 9,
     "capitulo": "3h 44min ouvidos"
   },
@@ -206,8 +200,8 @@
   {
     "id": "e5732fb9-121c-4b70-afb6-3d926e08f908",
     "usuario": "Ouvinte",
-    "progresso": 53,
-    "capitulo": "6h 23min ouvidos"
+    "progresso": 54,
+    "capitulo": "6h 26min ouvidos"
   },
   {
     "id": "88f15dab-acd2-477f-91fb-a6e12f6f880e",
@@ -230,8 +224,8 @@
   {
     "id": "a8a25689-fd41-4a4f-9ce2-849f4f5a40aa",
     "usuario": "pa.fernandokugi",
-    "progresso": 63,
-    "capitulo": "8h 18min ouvidos"
+    "progresso": 64,
+    "capitulo": "8h 26min ouvidos"
   },
   {
     "id": "72f3f955-6fb2-4407-ac30-8ec5bf033281",
@@ -255,24 +249,30 @@
     "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
     "usuario": "Ouvinte",
     "progresso": 7,
-    "capitulo": "1h 45min ouvidos"
+    "capitulo": "1h 50min ouvidos"
   },
   {
     "id": "b14ed8b1-d999-48db-aa09-b7ffc11bf7a3",
     "usuario": "Ouvinte",
     "progresso": 32,
-    "capitulo": "6h 20min ouvidos"
+    "capitulo": "6h 25min ouvidos"
   },
   {
     "id": "ef150fdb-33b7-410a-9c76-c2139b4b425b",
-    "usuario": "bt.teste",
+    "usuario": "Ouvinte",
     "progresso": 28,
     "capitulo": "11h 07min ouvidos"
   },
   {
     "id": "46d4bf4f-f1ae-4f80-9f9a-c6d152dbb417",
-    "usuario": "Ouvinte",
+    "usuario": "bt.lagaresgisele",
     "progresso": 21,
-    "capitulo": "2h 16min ouvidos"
+    "capitulo": "2h 19min ouvidos"
+  },
+  {
+    "id": "01625bb6-e180-47a0-945e-9d553f83bee7",
+    "usuario": "bt.edvan",
+    "progresso": 43,
+    "capitulo": "11h 18min ouvidos"
   }
 ]
