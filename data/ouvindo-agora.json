@@ -264,12 +264,6 @@
     "capitulo": "4h 33min ouvidos"
   },
   {
-    "id": "8b2d5f0a-a02c-40fe-b3d0-b62d0f33cca3",
-    "usuario": "yt.teste",
-    "progresso": 100,
-    "capitulo": "19h 54min ouvidos"
-  },
-  {
     "id": "8a58d8d7-d10d-4b3f-a50b-e1e84d5ed32a",
     "usuario": "Ouvinte",
     "progresso": 84,
@@ -280,5 +274,11 @@
     "usuario": "bt.kety",
     "progresso": 27,
     "capitulo": "4h 49min ouvidos"
+  },
+  {
+    "id": "7ef5ded6-03cf-44b0-8681-64f780b9e9de",
+    "usuario": "yt.teste",
+    "progresso": 99,
+    "capitulo": "11h 08min ouvidos"
   }
 ]
