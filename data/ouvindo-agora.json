@@ -240,15 +240,15 @@
     "capitulo": "1h 39min ouvidos"
   },
   {
-    "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
-    "usuario": "Ouvinte",
-    "progresso": 35,
-    "capitulo": "8h 38min ouvidos"
-  },
-  {
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
     "usuario": "Ouvinte",
     "progresso": 50,
     "capitulo": "4h 56min ouvidos"
+  },
+  {
+    "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
+    "usuario": "Ouvinte",
+    "progresso": 35,
+    "capitulo": "8h 40min ouvidos"
   }
 ]
