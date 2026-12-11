@@ -180,12 +180,6 @@
     "capitulo": "1h 13min ouvidos"
   },
   {
-    "id": "46d4bf4f-f1ae-4f80-9f9a-c6d152dbb417",
-    "usuario": "Ouvinte",
-    "progresso": 91,
-    "capitulo": "9h 58min ouvidos"
-  },
-  {
     "id": "47ccfb34-4754-494e-9ad1-79e1e26f1e33",
     "usuario": "Ouvinte",
     "progresso": 100,
@@ -236,7 +230,13 @@
   {
     "id": "c7529e31-75b6-4844-9d13-41ea174230f9",
     "usuario": "Pa.julianaconeglian",
-    "progresso": 16,
-    "capitulo": "1h 03min ouvidos"
+    "progresso": 18,
+    "capitulo": "1h 08min ouvidos"
+  },
+  {
+    "id": "46d4bf4f-f1ae-4f80-9f9a-c6d152dbb417",
+    "usuario": "bt.lagaresgisele",
+    "progresso": 91,
+    "capitulo": "10h 00min ouvidos"
   }
 ]
