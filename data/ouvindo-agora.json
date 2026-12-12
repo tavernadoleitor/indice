@@ -159,7 +159,7 @@
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "pa.teste2",
     "progresso": 33,
-    "capitulo": "3h 58min ouvidos"
+    "capitulo": "4h 03min ouvidos"
   },
   {
     "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
@@ -190,5 +190,11 @@
     "usuario": "pa.teste2",
     "progresso": 10,
     "capitulo": "1h 16min ouvidos"
+  },
+  {
+    "id": "2567fd79-93c6-41c2-ab85-9710b68cb516",
+    "usuario": "Ouvinte",
+    "progresso": 32,
+    "capitulo": "2h 22min ouvidos"
   }
 ]
