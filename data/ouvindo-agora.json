@@ -192,15 +192,15 @@
     "capitulo": "20h 45min ouvidos"
   },
   {
-    "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
-    "usuario": "pa.isabelamuller",
-    "progresso": 73,
-    "capitulo": "18h 07min ouvidos"
-  },
-  {
     "id": "68ca5760-80e3-4f2e-bec8-e16ccf5480ea",
     "usuario": "bt.teste",
-    "progresso": 20,
-    "capitulo": "1h 57min ouvidos"
+    "progresso": 21,
+    "capitulo": "2h 03min ouvidos"
+  },
+  {
+    "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
+    "usuario": "Ouvinte",
+    "progresso": 74,
+    "capitulo": "18h 09min ouvidos"
   }
 ]
