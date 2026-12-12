@@ -176,8 +176,8 @@
   {
     "id": "5cd853cf-a830-4a47-92b8-836ff0fa3e43",
     "usuario": "pa.fernandokugi",
-    "progresso": 74,
-    "capitulo": "18h 12min ouvidos"
+    "progresso": 75,
+    "capitulo": "18h 20min ouvidos"
   },
   {
     "id": "e2eddedf-1789-42ce-9bfa-381d685214c2",
@@ -212,7 +212,13 @@
   {
     "id": "b5efb277-0ab8-43b1-b3e1-c82c29a7a98a",
     "usuario": "Ouvinte",
-    "progresso": 32,
-    "capitulo": "3h 44min ouvidos"
+    "progresso": 33,
+    "capitulo": "3h 45min ouvidos"
+  },
+  {
+    "id": "d6816d2d-8ae9-484f-af39-6ca7b80458c1",
+    "usuario": "IsabellaF",
+    "progresso": 21,
+    "capitulo": "2h 03min ouvidos"
   }
 ]
