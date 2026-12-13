@@ -212,8 +212,8 @@
   {
     "id": "5c6e6ae3-080f-4a63-885e-c3e350e793ca",
     "usuario": "Ouvinte",
-    "progresso": 21,
-    "capitulo": "6h 00min ouvidos"
+    "progresso": 22,
+    "capitulo": "6h 05min ouvidos"
   },
   {
     "id": "ef150fdb-33b7-410a-9c76-c2139b4b425b",
@@ -232,5 +232,11 @@
     "usuario": "Ouvinte",
     "progresso": 28,
     "capitulo": "1h 31min ouvidos"
+  },
+  {
+    "id": "1eca09f0-e4e2-4240-9c04-ef2c586501c0",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "0min ouvidos"
   }
 ]
