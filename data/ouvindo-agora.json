@@ -206,8 +206,8 @@
   {
     "id": "5c6e6ae3-080f-4a63-885e-c3e350e793ca",
     "usuario": "Ouvinte",
-    "progresso": 28,
-    "capitulo": "7h 56min ouvidos"
+    "progresso": 29,
+    "capitulo": "7h 59min ouvidos"
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
@@ -249,6 +249,12 @@
     "id": "0d62051b-b3b3-4176-8a9d-c65b262d4dbe",
     "usuario": "yt.teste",
     "progresso": 4,
-    "capitulo": "1h 21min ouvidos"
+    "capitulo": "1h 27min ouvidos"
+  },
+  {
+    "id": "fa1c812d-6447-473d-bc39-a095eb0d0519",
+    "usuario": "pa.isadorarodrigues",
+    "progresso": 0,
+    "capitulo": "3min ouvidos"
   }
 ]
