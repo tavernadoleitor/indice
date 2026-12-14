@@ -254,31 +254,31 @@
   {
     "id": "7be2e03f-62bb-4218-942e-9c2aa76ea1bf",
     "usuario": "yt.teste",
-    "progresso": 12,
-    "capitulo": "1h 31min ouvidos"
+    "progresso": 13,
+    "capitulo": "1h 41min ouvidos"
   },
   {
     "id": "2cf76ecb-3a2a-4ee3-a2f4-c2199b95fd78",
     "usuario": "bt.teste",
-    "progresso": 7,
-    "capitulo": "1h 00min ouvidos"
+    "progresso": 8,
+    "capitulo": "1h 05min ouvidos"
   },
   {
     "id": "196d7f96-166a-4d88-9d24-aebdedd41d7b",
     "usuario": "bt.lagaresgisele",
-    "progresso": 23,
-    "capitulo": "2h 10min ouvidos"
+    "progresso": 24,
+    "capitulo": "2h 15min ouvidos"
   },
   {
     "id": "ef8d2101-133f-4ff1-8f2d-e3e63ffdc825",
     "usuario": "IsabelaC",
-    "progresso": 2,
-    "capitulo": "11min ouvidos"
+    "progresso": 3,
+    "capitulo": "16min ouvidos"
   },
   {
     "id": "be584176-7955-45bd-915f-3e15049dbeb6",
-    "usuario": "bt.Barbaratoff",
+    "usuario": "Ouvinte",
     "progresso": 3,
-    "capitulo": "35min ouvidos"
+    "capitulo": "38min ouvidos"
   }
 ]
