@@ -49,7 +49,7 @@
   },
   {
     "id": "44e8be57-d5c8-4c88-874c-5ed97e6bf33b",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 18,
     "capitulo": "2h 21min ouvidos"
   },
@@ -115,9 +115,9 @@
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
-    "usuario": "Ouvinte",
-    "progresso": 97,
-    "capitulo": "11h 54min ouvidos"
+    "usuario": "pa.teste2",
+    "progresso": 98,
+    "capitulo": "11h 58min ouvidos"
   },
   {
     "id": "cbdfec61-ae58-4055-bed9-4e3270ab085f",
@@ -133,13 +133,13 @@
   },
   {
     "id": "b8532c0b-26d5-4712-b858-160ec1c11f32",
-    "usuario": "Ouvinte",
+    "usuario": "pa.teste2",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
   {
     "id": "c4ccf65e-08d4-4735-aa64-d35bb820819e",
-    "usuario": "Ouvinte",
+    "usuario": "pa.medeiros",
     "progresso": 62,
     "capitulo": "16h 44min ouvidos"
   },
@@ -189,7 +189,7 @@
     "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
     "usuario": "Ouvinte",
     "progresso": 74,
-    "capitulo": "24h 39min ouvidos"
+    "capitulo": "24h 44min ouvidos"
   },
   {
     "id": "d44909b3-e54a-4d5b-b5fc-c59d629c9785",
@@ -225,7 +225,7 @@
     "id": "6091bf68-9384-49a2-b9a9-d229eee6e423",
     "usuario": "bt.Barbaratoff",
     "progresso": 47,
-    "capitulo": "9h 28min ouvidos"
+    "capitulo": "9h 33min ouvidos"
   },
   {
     "id": "e2902bb6-105b-459e-869b-304bfad47e13",
@@ -237,24 +237,24 @@
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
     "progresso": 2,
-    "capitulo": "44min ouvidos"
+    "capitulo": "48min ouvidos"
   },
   {
     "id": "0d62051b-b3b3-4176-8a9d-c65b262d4dbe",
     "usuario": "yt.teste",
     "progresso": 23,
-    "capitulo": "8h 48min ouvidos"
-  },
-  {
-    "id": "7ef5ded6-03cf-44b0-8681-64f780b9e9de",
-    "usuario": "yt.teste",
-    "progresso": 29,
-    "capitulo": "3h 13min ouvidos"
+    "capitulo": "8h 54min ouvidos"
   },
   {
     "id": "14c75c19-0a62-4ef1-99f2-70831cfefaef",
     "usuario": "pa.monicars",
-    "progresso": 46,
-    "capitulo": "1h 59min ouvidos"
+    "progresso": 48,
+    "capitulo": "2h 04min ouvidos"
+  },
+  {
+    "id": "7ef5ded6-03cf-44b0-8681-64f780b9e9de",
+    "usuario": "yt.teste",
+    "progresso": 31,
+    "capitulo": "3h 24min ouvidos"
   }
 ]
