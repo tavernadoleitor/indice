@@ -387,7 +387,7 @@
     "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
     "usuario": "Ouvinte",
     "progresso": 81,
-    "capitulo": "27h 04min ouvidos"
+    "capitulo": "27h 09min ouvidos"
   },
   {
     "id": "b6a84fe2-b614-4a56-ba8c-c3e2a9200713",
@@ -434,8 +434,8 @@
   {
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
-    "progresso": 18,
-    "capitulo": "5h 58min ouvidos"
+    "progresso": 19,
+    "capitulo": "6h 02min ouvidos"
   },
   {
     "id": "1d08c8f3-b86d-4bda-8a52-5fecdfc22250",
@@ -506,14 +506,14 @@
   {
     "id": "633a3758-7ca5-4f28-ba9f-901aacd92c7e",
     "usuario": "MayraT",
-    "progresso": 53,
-    "capitulo": "6h 30min ouvidos"
+    "progresso": 55,
+    "capitulo": "6h 39min ouvidos"
   },
   {
     "id": "f8536c60-e247-4d75-af83-db87aa968a78",
     "usuario": "Ouvinte",
-    "progresso": 84,
-    "capitulo": "7h 52min ouvidos"
+    "progresso": 85,
+    "capitulo": "7h 55min ouvidos"
   },
   {
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
@@ -572,8 +572,8 @@
   {
     "id": "ef150fdb-33b7-410a-9c76-c2139b4b425b",
     "usuario": "bt.teste",
-    "progresso": 51,
-    "capitulo": "20h 13min ouvidos"
+    "progresso": 52,
+    "capitulo": "20h 17min ouvidos"
   },
   {
     "id": "d2da2524-1896-4be1-842e-5414728b3c89",
@@ -588,15 +588,27 @@
     "capitulo": "Em reproducao"
   },
   {
-    "id": "d2da2524-1896-4be1-842e-5414728b3c89",
+    "id": "0d035287-8625-4b9c-bcaa-912768e5b551",
+    "usuario": "Ouvinte",
+    "progresso": 2,
+    "capitulo": "21min ouvidos"
+  },
+  {
+    "id": "43ac4c35-87e6-49e9-9283-1dd3c46bf0b7",
+    "usuario": "Ouvinte",
+    "progresso": 2,
+    "capitulo": "13min ouvidos"
+  },
+  {
+    "id": "43ac4c35-87e6-49e9-9283-1dd3c46bf0b7",
     "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
   {
-    "id": "0d035287-8625-4b9c-bcaa-912768e5b551",
+    "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
     "usuario": "Ouvinte",
-    "progresso": 1,
-    "capitulo": "16min ouvidos"
+    "progresso": 0,
+    "capitulo": "Em reproducao"
   }
 ]
