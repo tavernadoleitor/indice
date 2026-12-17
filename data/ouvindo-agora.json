@@ -102,12 +102,6 @@
     "capitulo": "Em reproducao"
   },
   {
-    "id": "cbdfec61-ae58-4055-bed9-4e3270ab085f",
-    "usuario": "yt.teste",
-    "progresso": 14,
-    "capitulo": "1h 53min ouvidos"
-  },
-  {
     "id": "c5a5f16e-8134-4164-9873-067acf98ee4c",
     "usuario": "Ouvinte",
     "progresso": 11,
@@ -249,7 +243,7 @@
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
     "usuario": "yt.teste",
     "progresso": 85,
-    "capitulo": "8h 20min ouvidos"
+    "capitulo": "8h 25min ouvidos"
   },
   {
     "id": "97d6064d-4bfe-4d01-9d6b-b866415bdf81",
@@ -262,5 +256,11 @@
     "usuario": "Ouvinte",
     "progresso": 4,
     "capitulo": "11min ouvidos"
+  },
+  {
+    "id": "cbdfec61-ae58-4055-bed9-4e3270ab085f",
+    "usuario": "yt.teste",
+    "progresso": 14,
+    "capitulo": "1h 55min ouvidos"
   }
 ]
