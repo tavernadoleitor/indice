@@ -31,7 +31,7 @@
   },
   {
     "id": "13a4971a-4241-4023-a7b2-b88b4af2f212",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 24,
     "capitulo": "2h 47min ouvidos"
   },
@@ -43,7 +43,7 @@
   },
   {
     "id": "3c0191cc-b204-490e-8831-3ea89666c13b",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "0min ouvidos"
   },
@@ -61,7 +61,7 @@
   },
   {
     "id": "6fc97802-de5c-4da8-a874-2012abce445b",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 100,
     "capitulo": "8h 26min ouvidos"
   },
@@ -73,7 +73,7 @@
   },
   {
     "id": "88f15dab-acd2-477f-91fb-a6e12f6f880e",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 77,
     "capitulo": "8h 04min ouvidos"
   },
@@ -85,7 +85,7 @@
   },
   {
     "id": "80218832-efd5-4a01-9739-97c213abef73",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 1,
     "capitulo": "7min ouvidos"
   },
@@ -139,13 +139,13 @@
   },
   {
     "id": "b3c803f3-0da4-454f-939e-3fd35c95c34d",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 100,
     "capitulo": "9h 17min ouvidos"
   },
   {
     "id": "32415ee8-b1a4-4b28-b223-bbcd7ec88fda",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 10,
     "capitulo": "1h 15min ouvidos"
   },
@@ -193,7 +193,7 @@
   },
   {
     "id": "7ef5ded6-03cf-44b0-8681-64f780b9e9de",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 31,
     "capitulo": "3h 24min ouvidos"
   },
@@ -211,7 +211,7 @@
   },
   {
     "id": "0d62051b-b3b3-4176-8a9d-c65b262d4dbe",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 26,
     "capitulo": "9h 50min ouvidos"
   },
@@ -235,9 +235,9 @@
   },
   {
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 100,
-    "capitulo": "9h 50min ouvidos"
+    "capitulo": "9h 52min ouvidos"
   },
   {
     "id": "97d6064d-4bfe-4d01-9d6b-b866415bdf81",
@@ -253,7 +253,7 @@
   },
   {
     "id": "cbdfec61-ae58-4055-bed9-4e3270ab085f",
-    "usuario": "yt.teste",
+    "usuario": "Ouvinte",
     "progresso": 15,
     "capitulo": "1h 59min ouvidos"
   },
@@ -262,5 +262,11 @@
     "usuario": "Ouvinte",
     "progresso": 18,
     "capitulo": "2h 21min ouvidos"
+  },
+  {
+    "id": "3a1cd1ac-34dc-458f-975a-488ebadd8286",
+    "usuario": "giovana",
+    "progresso": 0,
+    "capitulo": "2min ouvidos"
   }
 ]
