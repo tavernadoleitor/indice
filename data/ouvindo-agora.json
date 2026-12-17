@@ -1,75 +1,9 @@
 [
   {
-    "id": "1eca09f0-e4e2-4240-9c04-ef2c586501c0",
-    "usuario": "Ouvinte",
-    "progresso": 0,
-    "capitulo": "Em reproducao"
-  },
-  {
-    "id": "0b433bd3-9b83-4836-9499-c3bbbfe2bd28",
-    "usuario": "Ouvinte",
-    "progresso": 81,
-    "capitulo": "4h 08min ouvidos"
-  },
-  {
     "id": "fa1c812d-6447-473d-bc39-a095eb0d0519",
     "usuario": "Ouvinte",
     "progresso": 14,
     "capitulo": "3h 22min ouvidos"
-  },
-  {
-    "id": "0b433bd3-9b83-4836-9499-c3bbbfe2bd28",
-    "usuario": "Ouvinte",
-    "progresso": 99,
-    "capitulo": "5h 03min ouvidos"
-  },
-  {
-    "id": "50b92410-ce76-49c0-8912-2b166276f756",
-    "usuario": "Ouvinte",
-    "progresso": 47,
-    "capitulo": "5h 55min ouvidos"
-  },
-  {
-    "id": "13a4971a-4241-4023-a7b2-b88b4af2f212",
-    "usuario": "Ouvinte",
-    "progresso": 24,
-    "capitulo": "2h 47min ouvidos"
-  },
-  {
-    "id": "1b91a632-52b3-47b4-861a-7b98ca80e4d4",
-    "usuario": "Ouvinte",
-    "progresso": 59,
-    "capitulo": "9h 18min ouvidos"
-  },
-  {
-    "id": "3c0191cc-b204-490e-8831-3ea89666c13b",
-    "usuario": "Ouvinte",
-    "progresso": 0,
-    "capitulo": "0min ouvidos"
-  },
-  {
-    "id": "68ca5760-80e3-4f2e-bec8-e16ccf5480ea",
-    "usuario": "Ouvinte",
-    "progresso": 36,
-    "capitulo": "3h 30min ouvidos"
-  },
-  {
-    "id": "89058cc8-6830-4e44-9114-ba5133e05096",
-    "usuario": "Ouvinte",
-    "progresso": 15,
-    "capitulo": "1h 42min ouvidos"
-  },
-  {
-    "id": "6fc97802-de5c-4da8-a874-2012abce445b",
-    "usuario": "Ouvinte",
-    "progresso": 100,
-    "capitulo": "8h 26min ouvidos"
-  },
-  {
-    "id": "f8536c60-e247-4d75-af83-db87aa968a78",
-    "usuario": "Ouvinte",
-    "progresso": 74,
-    "capitulo": "6h 53min ouvidos"
   },
   {
     "id": "88f15dab-acd2-477f-91fb-a6e12f6f880e",
@@ -268,5 +202,11 @@
     "usuario": "Ouvinte",
     "progresso": 1,
     "capitulo": "5min ouvidos"
+  },
+  {
+    "id": "8f5768ad-3b15-4c98-9011-946958dbcd2b",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "1min ouvidos"
   }
 ]
