@@ -31,7 +31,7 @@
   },
   {
     "id": "b8532c0b-26d5-4712-b858-160ec1c11f32",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "Em reproducao"
   },
@@ -79,7 +79,7 @@
   },
   {
     "id": "70b9e9f8-365b-4089-9b53-48c780744332",
-    "usuario": "leitor",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "1min ouvidos"
   },
@@ -127,7 +127,7 @@
   },
   {
     "id": "97d6064d-4bfe-4d01-9d6b-b866415bdf81",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "2min ouvidos"
   },
@@ -139,7 +139,7 @@
   },
   {
     "id": "44e8be57-d5c8-4c88-874c-5ed97e6bf33b",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 18,
     "capitulo": "2h 21min ouvidos"
   },
@@ -175,7 +175,7 @@
   },
   {
     "id": "0dd503d3-5768-4436-9ad6-e755d0eec576",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "0min ouvidos"
   },
@@ -237,11 +237,11 @@
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
     "progresso": 13,
-    "capitulo": "4h 08min ouvidos"
+    "capitulo": "4h 12min ouvidos"
   },
   {
     "id": "71c0a1f7-82fc-40b9-9eee-a7e57511236f",
-    "usuario": "leitor",
+    "usuario": "Ouvinte",
     "progresso": 4,
     "capitulo": "28min ouvidos"
   },
@@ -349,9 +349,9 @@
   },
   {
     "id": "7698ddbd-f025-45b1-befa-58edab7e223d",
-    "usuario": "pa.teste2",
+    "usuario": "Ouvinte",
     "progresso": 4,
-    "capitulo": "56min ouvidos"
+    "capitulo": "1h 01min ouvidos"
   },
   {
     "id": "1eca09f0-e4e2-4240-9c04-ef2c586501c0",
@@ -405,7 +405,7 @@
     "id": "2cf76ecb-3a2a-4ee3-a2f4-c2199b95fd78",
     "usuario": "MayraT",
     "progresso": 4,
-    "capitulo": "30min ouvidos"
+    "capitulo": "38min ouvidos"
   },
   {
     "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
@@ -416,7 +416,7 @@
   {
     "id": "14c75c19-0a62-4ef1-99f2-70831cfefaef",
     "usuario": "pa.monicars",
-    "progresso": 72,
-    "capitulo": "3h 07min ouvidos"
+    "progresso": 74,
+    "capitulo": "3h 12min ouvidos"
   }
 ]
