@@ -72,12 +72,6 @@
     "capitulo": "24h 56min ouvidos"
   },
   {
-    "id": "5b9e4abb-9e73-4239-9276-acc924eec23a",
-    "usuario": "Ouvinte",
-    "progresso": 70,
-    "capitulo": "22h 53min ouvidos"
-  },
-  {
     "id": "739b28ed-2a48-4f62-acf5-5c01283fb70c",
     "usuario": "Ouvinte",
     "progresso": 7,
@@ -242,14 +236,14 @@
   {
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
-    "progresso": 11,
-    "capitulo": "3h 40min ouvidos"
+    "progresso": 12,
+    "capitulo": "3h 44min ouvidos"
   },
   {
     "id": "71c0a1f7-82fc-40b9-9eee-a7e57511236f",
     "usuario": "leitor",
-    "progresso": 2,
-    "capitulo": "16min ouvidos"
+    "progresso": 3,
+    "capitulo": "21min ouvidos"
   },
   {
     "id": "d4863937-ab46-4836-ad82-5e4a25acbd66",
@@ -357,12 +351,60 @@
     "id": "7698ddbd-f025-45b1-befa-58edab7e223d",
     "usuario": "pa.teste2",
     "progresso": 2,
-    "capitulo": "26min ouvidos"
+    "capitulo": "31min ouvidos"
   },
   {
     "id": "14c75c19-0a62-4ef1-99f2-70831cfefaef",
     "usuario": "pa.monicars",
-    "progresso": 66,
-    "capitulo": "2h 49min ouvidos"
+    "progresso": 67,
+    "capitulo": "2h 52min ouvidos"
+  },
+  {
+    "id": "1eca09f0-e4e2-4240-9c04-ef2c586501c0",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "0min ouvidos"
+  },
+  {
+    "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "3min ouvidos"
+  },
+  {
+    "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "Em reproducao"
+  },
+  {
+    "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "3min ouvidos"
+  },
+  {
+    "id": "5b9e4abb-9e73-4239-9276-acc924eec23a",
+    "usuario": "pa.fernandokugi",
+    "progresso": 70,
+    "capitulo": "22h 58min ouvidos"
+  },
+  {
+    "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "Em reproducao"
+  },
+  {
+    "id": "a3939997-9189-4bc9-91e2-86db62ef94f0",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "3min ouvidos"
+  },
+  {
+    "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
+    "usuario": "Ouvinte",
+    "progresso": 0,
+    "capitulo": "Em reproducao"
   }
 ]
