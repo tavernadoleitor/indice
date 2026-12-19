@@ -210,12 +210,6 @@
     "capitulo": "1h 20min ouvidos"
   },
   {
-    "id": "a7d634a3-db12-42f2-a0a7-a9da05c8d9bc",
-    "usuario": "Ouvinte",
-    "progresso": 27,
-    "capitulo": "3h 44min ouvidos"
-  },
-  {
     "id": "44e8be57-d5c8-4c88-874c-5ed97e6bf33b",
     "usuario": "Ouvinte",
     "progresso": 18,
@@ -231,6 +225,12 @@
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
     "progresso": 54,
-    "capitulo": "17h 26min ouvidos"
+    "capitulo": "17h 31min ouvidos"
+  },
+  {
+    "id": "a7d634a3-db12-42f2-a0a7-a9da05c8d9bc",
+    "usuario": "bt.Barbaratoff",
+    "progresso": 28,
+    "capitulo": "3h 48min ouvidos"
   }
 ]
