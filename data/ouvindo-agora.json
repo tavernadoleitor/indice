@@ -183,7 +183,7 @@
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
     "progresso": 89,
-    "capitulo": "28h 51min ouvidos"
+    "capitulo": "28h 56min ouvidos"
   },
   {
     "id": "b5a263f3-ca4d-4c07-83e8-638bf8082f82",
@@ -262,5 +262,11 @@
     "usuario": "Ouvinte",
     "progresso": 45,
     "capitulo": "11h 57min ouvidos"
+  },
+  {
+    "id": "35c3da9b-2989-45bd-ab63-c2921ef2f113",
+    "usuario": "bt.anatavares",
+    "progresso": 0,
+    "capitulo": "Em reproducao"
   }
 ]
