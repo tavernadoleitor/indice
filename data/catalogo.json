@@ -1010,7 +1010,7 @@
   {
     "id": "bce97cdc-c57b-4f4f-8ae6-257073fe9df2",
     "titulo": "Como Convencer Alguém em 90 Segundos",
-    "autor": "",
+    "autor": "Nicholas Boothman",
     "narrador": "",
     "genero": "",
     "duracao": "7h 04min",
@@ -3278,14 +3278,14 @@
   {
     "id": "ab7a10d0-52e8-4923-a0e0-927ba9bd8a6e",
     "titulo": "Encruzilhada dos Corvos",
-    "autor": "",
+    "autor": "Andrzej Sapkowski",
     "narrador": "Mauro Ramos",
     "genero": "",
     "duracao": "9h 47min",
     "serie": "The witcher #9",
     "adicionado_em": "2026-03-15",
     "capa": "capas/ab7a10d0-52e8-4923-a0e0-927ba9bd8a6e.jpg",
-    "descricao": "Andrzej Sapkowski"
+    "descricao": ""
   },
   {
     "id": "06543290-0bf4-482d-ba96-08a0036baff6",
@@ -6734,14 +6734,14 @@
   {
     "id": "854e8498-54c0-4392-a7ec-62e8b765a6f7",
     "titulo": "O Demônio do Meio-dia",
-    "autor": "",
+    "autor": "Andrew Solomon",
     "narrador": "",
     "genero": "",
     "duracao": "28h 59min",
     "serie": "",
     "adicionado_em": "2025-09-22",
     "capa": "capas/854e8498-54c0-4392-a7ec-62e8b765a6f7.jpg",
-    "descricao": "Andrew Solomon"
+    "descricao": ""
   },
   {
     "id": "98eac3be-5b26-4e6e-b624-18ae15e1ce63",
@@ -6878,7 +6878,7 @@
   {
     "id": "7441443b-afc7-4e4d-8cd2-9705300c20e6",
     "titulo": "A Divina Comedia",
-    "autor": "",
+    "autor": "Dante Alighieri",
     "narrador": "",
     "genero": "",
     "duracao": "18h 42min",
@@ -12578,14 +12578,14 @@
   {
     "id": "c7529e31-75b6-4844-9d13-41ea174230f9",
     "titulo": "108 Contos e Parábolas Orientais",
-    "autor": "",
+    "autor": "Monja Coen",
     "narrador": "",
     "genero": "",
     "duracao": "6h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/c7529e31-75b6-4844-9d13-41ea174230f9.jpg",
-    "descricao": "Monja Coen"
+    "descricao": ""
   },
   {
     "id": "aefd870e-0636-4ad4-a5aa-284e3495a371",
@@ -12601,8 +12601,8 @@
   },
   {
     "id": "5d028b64-640a-497c-b647-2ba30343c0d4",
-    "titulo": "George Orwell",
-    "autor": "",
+    "titulo": "1984",
+    "autor": "George Orwell",
     "narrador": "",
     "genero": "",
     "duracao": "18h 50min",
@@ -12638,7 +12638,7 @@
   {
     "id": "1bc8bc15-e2cf-4c28-814b-d8317310ae27",
     "titulo": "A 5ª Onda",
-    "autor": "",
+    "autor": "Rick Yancey",
     "narrador": "",
     "genero": "",
     "duracao": "30h 09min",
@@ -12650,26 +12650,26 @@
   {
     "id": "75c24d37-f1a5-4d21-99ed-9a199d49a25a",
     "titulo": "A Batalha do Labirinto",
-    "autor": "",
+    "autor": "Rick Riordan",
     "narrador": "",
     "genero": "",
     "duracao": "12h 14min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/75c24d37-f1a5-4d21-99ed-9a199d49a25a.jpg",
-    "descricao": "Rick Riordan"
+    "descricao": ""
   },
   {
     "id": "1acc5332-1fc4-42c0-b4c9-f3710e9f1fdd",
     "titulo": "A Biblioteca de Paris",
-    "autor": "",
+    "autor": "Janet Skeslien Charles",
     "narrador": "",
     "genero": "",
     "duracao": "11h 51min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1acc5332-1fc4-42c0-b4c9-f3710e9f1fdd.jpg",
-    "descricao": "Janet Skeslien Charles"
+    "descricao": ""
   },
   {
     "id": "acd15863-70f2-44f1-b074-1d9966eccdd8",
@@ -12710,26 +12710,26 @@
   {
     "id": "53bd4555-b4ec-4711-b147-0573644605a7",
     "titulo": "A carta secreta",
-    "autor": "",
+    "autor": "Lucinda Riley",
     "narrador": "",
     "genero": "",
     "duracao": "19h 04min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/53bd4555-b4ec-4711-b147-0573644605a7.jpg",
-    "descricao": "Lucinda Riley"
+    "descricao": ""
   },
   {
     "id": "f297e3bc-7941-4d55-9d5e-f5b38967272d",
     "titulo": "A Casa das Marés",
-    "autor": "",
+    "autor": "Jojo Moyes",
     "narrador": "",
     "genero": "",
     "duracao": "15h 34min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f297e3bc-7941-4d55-9d5e-f5b38967272d.jpg",
-    "descricao": "Jojo Moyes"
+    "descricao": ""
   },
   {
     "id": "d6aabe91-5e9a-4a2c-874a-ec8aadaad0ec",
@@ -12758,50 +12758,50 @@
   {
     "id": "1c11f5ef-af99-4d26-b037-f5687905229b",
     "titulo": "A Chave de Bronze",
-    "autor": "",
+    "autor": "Holly Black, Cassandra Clare",
     "narrador": "",
     "genero": "",
     "duracao": "6h 59min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1c11f5ef-af99-4d26-b037-f5687905229b.jpg",
-    "descricao": "Holly Black, Cassandra Clare"
+    "descricao": ""
   },
   {
     "id": "f950455e-5462-435c-8679-041896a91ec6",
     "titulo": "A coragem de não agradar",
-    "autor": "",
+    "autor": "Ichiro Kishimi, Fumitake Koga",
     "narrador": "",
     "genero": "",
     "duracao": "6h 55min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f950455e-5462-435c-8679-041896a91ec6.jpg",
-    "descricao": "Ichiro Kishimi"
+    "descricao": ""
   },
   {
     "id": "7f75be5f-9750-4498-a7db-d6f28c4de2d4",
     "titulo": "A Dama Mais Apaixonada",
-    "autor": "",
+    "autor": "Julia Quinn, Eloisa James, Connie Brockway",
     "narrador": "",
     "genero": "",
     "duracao": "10h 33min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/7f75be5f-9750-4498-a7db-d6f28c4de2d4.jpg",
-    "descricao": "Julia Quinn, Eloisa James, Connie Brockway"
+    "descricao": ""
   },
   {
     "id": "6cef70d9-1826-42a0-a1eb-2a3ced3e206e",
     "titulo": "A Dama Mais Desejada",
-    "autor": "",
+    "autor": "Julia Quinn, Eloisa James, Connie Brockway",
     "narrador": "",
     "genero": "",
     "duracao": "10h 08min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/6cef70d9-1826-42a0-a1eb-2a3ced3e206e.jpg",
-    "descricao": "Julia Quinn, Eloisa James, Connie Brockway"
+    "descricao": ""
   },
   {
     "id": "b7f20eed-2263-4f48-91e3-6b566bb9796a",
@@ -12818,26 +12818,26 @@
   {
     "id": "f523eaea-9058-4e10-bca3-fd5bdf580ba9",
     "titulo": "A doceria mágica da Rua do Anoitecer",
-    "autor": "",
+    "autor": "Hiyoko Kurisu",
     "narrador": "",
     "genero": "",
     "duracao": "4h 11min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f523eaea-9058-4e10-bca3-fd5bdf580ba9.jpg",
-    "descricao": "Hiyoko Kurisu"
+    "descricao": ""
   },
   {
     "id": "2f8376c9-9311-4192-bc69-d566aea95bc1",
     "titulo": "A Elegância do Ouriço",
-    "autor": "",
+    "autor": "Muriel Barbery",
     "narrador": "",
     "genero": "",
     "duracao": "9h 55min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/2f8376c9-9311-4192-bc69-d566aea95bc1.jpg",
-    "descricao": "Muriel Barbery"
+    "descricao": ""
   },
   {
     "id": "7783a5fa-6e91-4bd1-9a0b-c1c235de2f05",
@@ -12866,50 +12866,50 @@
   {
     "id": "c46a8726-318a-48ea-af99-34a566aa2ba5",
     "titulo": "A Espera de um Milagre",
-    "autor": "",
+    "autor": "Stephen King",
     "narrador": "",
     "genero": "",
     "duracao": "16h 32min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/c46a8726-318a-48ea-af99-34a566aa2ba5.jpg",
-    "descricao": "Stephen King"
+    "descricao": ""
   },
   {
     "id": "1dfc771d-a9ec-432a-bd34-5dd4cd6de1ea",
     "titulo": "A Espiã",
-    "autor": "",
+    "autor": "Tess Gerritsen",
     "narrador": "",
     "genero": "",
     "duracao": "12h 19min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1dfc771d-a9ec-432a-bd34-5dd4cd6de1ea.jpg",
-    "descricao": "Tess Gerritsen"
+    "descricao": ""
   },
   {
     "id": "da0e0a13-98eb-44eb-9349-462c0a412ce8",
     "titulo": "A forma da noite",
-    "autor": "",
+    "autor": "Tess Gerritsen",
     "narrador": "",
     "genero": "",
     "duracao": "11h 09min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/da0e0a13-98eb-44eb-9349-462c0a412ce8.jpg",
-    "descricao": "Tess Gerritsen"
+    "descricao": ""
   },
   {
     "id": "338992d6-3adc-4320-a5ae-a225bf70aeff",
     "titulo": "A Forma da Água",
-    "autor": "",
+    "autor": "Guillermo del Toro, Daniel Kraus",
     "narrador": "",
     "genero": "",
     "duracao": "13h 44min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/338992d6-3adc-4320-a5ae-a225bf70aeff.jpg",
-    "descricao": "Guillermo del Toro, Daniel Kraus"
+    "descricao": ""
   },
   {
     "id": "6d6b8234-ec75-4afb-804e-61f30b4feb3b",
@@ -12938,7 +12938,7 @@
   {
     "id": "93ba5776-4f71-47f5-a956-93632c0c4632",
     "titulo": "A Geração Ansiosa",
-    "autor": "",
+    "autor": "Jonathan Haidt",
     "narrador": "",
     "genero": "",
     "duracao": "11h 17min",
@@ -12950,38 +12950,38 @@
   {
     "id": "f72edab5-0803-43e6-95fe-f7ba0c2e4219",
     "titulo": "A grande solidão",
-    "autor": "",
+    "autor": "Kristin Hannah",
     "narrador": "",
     "genero": "",
     "duracao": "18h 06min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f72edab5-0803-43e6-95fe-f7ba0c2e4219.jpg",
-    "descricao": "Kristin Hannah"
+    "descricao": ""
   },
   {
     "id": "168406b7-a111-4b6c-9154-8b1e4db7fe39",
     "titulo": "A Guarda-costas",
-    "autor": "",
+    "autor": "Katherine Center",
     "narrador": "",
     "genero": "",
     "duracao": "11h 23min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/168406b7-a111-4b6c-9154-8b1e4db7fe39.jpg",
-    "descricao": "Katherine Center"
+    "descricao": ""
   },
   {
     "id": "f0663550-21bf-4e35-82ae-780a8171d990",
     "titulo": "A História",
-    "autor": "",
+    "autor": "The Zondervan Corporation",
     "narrador": "",
     "genero": "",
     "duracao": "18h 44min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f0663550-21bf-4e35-82ae-780a8171d990.jpg",
-    "descricao": "The Zondervan Corporation"
+    "descricao": ""
   },
   {
     "id": "05cc88a3-d41f-4e62-846a-e03d08a79060",
@@ -13010,14 +13010,14 @@
   {
     "id": "4cfa724d-c067-4b1a-baaf-048cb24b42e3",
     "titulo": "A Lista de Convidados",
-    "autor": "",
+    "autor": "Lucy Foley",
     "narrador": "",
     "genero": "",
     "duracao": "11h 38min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/4cfa724d-c067-4b1a-baaf-048cb24b42e3.jpg",
-    "descricao": "Lucy Foley"
+    "descricao": ""
   },
   {
     "id": "32aa6f26-f674-4f1e-9707-8d6f2de1e1f3",
@@ -13046,14 +13046,14 @@
   {
     "id": "b225faa1-71a1-44ba-a686-bacf44c547f7",
     "titulo": "A Luva de Cobre",
-    "autor": "",
+    "autor": "Holly Black, Cassandra Clare",
     "narrador": "",
     "genero": "",
     "duracao": "7h 32min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/b225faa1-71a1-44ba-a686-bacf44c547f7.jpg",
-    "descricao": "Holly Black, Cassandra Clare"
+    "descricao": ""
   },
   {
     "id": "3ce25cbf-47d5-47fc-9631-afcada635e68",
@@ -13082,26 +13082,26 @@
   {
     "id": "1ab82196-975b-4e12-8cb7-8e82422bc80b",
     "titulo": "A Maldição do Titã",
-    "autor": "",
+    "autor": "Rick Riordan",
     "narrador": "",
     "genero": "",
     "duracao": "10h 17min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1ab82196-975b-4e12-8cb7-8e82422bc80b.jpg",
-    "descricao": "Rick Riordan"
+    "descricao": ""
   },
   {
     "id": "0dbf98f1-3218-426b-b7a5-ced81d1e58cc",
     "titulo": "A Menina que Roubava Livros",
-    "autor": "",
+    "autor": "Markus Zusak",
     "narrador": "",
     "genero": "",
     "duracao": "17h 32min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/0dbf98f1-3218-426b-b7a5-ced81d1e58cc.jpg",
-    "descricao": "Markus Zusak"
+    "descricao": ""
   },
   {
     "id": "1e00988f-0a23-416c-88e7-d70be7f32dac",
@@ -13118,19 +13118,19 @@
   {
     "id": "35a4bdb2-a55f-488b-8d9f-610bdfd9a776",
     "titulo": "A Montanha Mágica",
-    "autor": "",
+    "autor": "Thomas Mann",
     "narrador": "",
     "genero": "",
     "duracao": "43h 40min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/35a4bdb2-a55f-488b-8d9f-610bdfd9a776.jpg",
-    "descricao": "Thomas Mann"
+    "descricao": ""
   },
   {
     "id": "e3e4c22c-57d0-4e9a-b306-4c8131f7426a",
     "titulo": "A Morte é Um Dia que Vale a Pena Viver",
-    "autor": "",
+    "autor": "Ana Claudia Quintana Arantes",
     "narrador": "",
     "genero": "",
     "duracao": "4h 27min",
@@ -13142,50 +13142,50 @@
   {
     "id": "4b462516-c30c-4fef-91a3-042a7047ea9a",
     "titulo": "A Mulher na Janela",
-    "autor": "",
+    "autor": "A. J. Finn",
     "narrador": "",
     "genero": "",
     "duracao": "13h 07min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/4b462516-c30c-4fef-91a3-042a7047ea9a.jpg",
-    "descricao": "A. J. Finn"
+    "descricao": ""
   },
   {
     "id": "23e822b1-ca8b-4ae3-a066-9f91da58b07a",
     "titulo": "A Musa Dos Pesadelos",
-    "autor": "",
+    "autor": "Laini Taylor",
     "narrador": "",
     "genero": "",
     "duracao": "17h 19min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/23e822b1-ca8b-4ae3-a066-9f91da58b07a.jpg",
-    "descricao": "Laini Taylor"
+    "descricao": ""
   },
   {
     "id": "c88f7ce9-f14f-4ffb-9c26-8a6d428252ac",
     "titulo": "A Máscara de Prata",
-    "autor": "",
+    "autor": "Holly Black, Cassandra Clare",
     "narrador": "",
     "genero": "",
     "duracao": "6h 09min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/c88f7ce9-f14f-4ffb-9c26-8a6d428252ac.jpg",
-    "descricao": "Holly Black, Cassandra Clare"
+    "descricao": ""
   },
   {
     "id": "e378614e-c6dc-48e8-a99b-1dab2dff0d85",
     "titulo": "A Música do Silêncio",
-    "autor": "",
+    "autor": "Patrick Rothfuss",
     "narrador": "",
     "genero": "",
     "duracao": "3h 51min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/e378614e-c6dc-48e8-a99b-1dab2dff0d85.jpg",
-    "descricao": "Patrick Rothfuss"
+    "descricao": ""
   },
   {
     "id": "b171495b-03d0-4f88-abf8-ce4f8662c4cf",
@@ -13202,14 +13202,14 @@
   {
     "id": "813a8c67-5260-467c-a8bf-07986f257ce8",
     "titulo": "A Origem das Espécies",
-    "autor": "",
+    "autor": "Charles Darwin",
     "narrador": "",
     "genero": "",
     "duracao": "21h 45min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/813a8c67-5260-467c-a8bf-07986f257ce8.jpg",
-    "descricao": "Charles Darwin"
+    "descricao": ""
   },
   {
     "id": "7c5fddf3-c5b5-4666-a65b-1facf6c256a9",
@@ -13226,38 +13226,38 @@
   {
     "id": "f5cec2ba-35cd-4ca2-b41b-db790607f0ed",
     "titulo": "A Pequena Padaria do Brooklyn",
-    "autor": "",
+    "autor": "Julie Caplin",
     "narrador": "",
     "genero": "",
     "duracao": "12h 27min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f5cec2ba-35cd-4ca2-b41b-db790607f0ed.jpg",
-    "descricao": "Julie Caplin"
+    "descricao": ""
   },
   {
     "id": "8c1873c0-e872-4988-8995-c9e067c6ca09",
     "titulo": "A Pergunta e a Resposta",
-    "autor": "",
+    "autor": "Patrick Ness",
     "narrador": "",
     "genero": "",
     "duracao": "14h 24min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8c1873c0-e872-4988-8995-c9e067c6ca09.jpg",
-    "descricao": "Patrick Ness"
+    "descricao": ""
   },
   {
     "id": "5a2edf0b-d6b5-4346-bec8-944fee452c07",
     "titulo": "A Pirâmide da Sabedoria",
-    "autor": "",
+    "autor": "Brett McCracken",
     "narrador": "",
     "genero": "",
     "duracao": "4h 42min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/5a2edf0b-d6b5-4346-bec8-944fee452c07.jpg",
-    "descricao": "Brett McCracken"
+    "descricao": ""
   },
   {
     "id": "dd8e6c43-94bc-46b7-b3c4-fcbdf514e2fe",
@@ -13274,26 +13274,26 @@
   {
     "id": "e665a2df-9dbb-4473-b867-e4dc74c21e50",
     "titulo": "A Rainha do Nada",
-    "autor": "",
+    "autor": "Holly Black",
     "narrador": "",
     "genero": "",
     "duracao": "10h 04min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/e665a2df-9dbb-4473-b867-e4dc74c21e50.jpg",
-    "descricao": "Holly Black"
+    "descricao": ""
   },
   {
     "id": "b6db63a6-d157-4126-b22c-cdeb321aeb59",
     "titulo": "A Rainha Vermelha",
-    "autor": "",
+    "autor": "Victoria Aveyard",
     "narrador": "",
     "genero": "",
     "duracao": "13h 25min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/b6db63a6-d157-4126-b22c-cdeb321aeb59.jpg",
-    "descricao": "Victoria Aveyard"
+    "descricao": ""
   },
   {
     "id": "d139c641-cd3c-47f3-99a2-152ed2b11d0e",
@@ -13310,26 +13310,26 @@
   {
     "id": "cfe8d29b-5bf6-4927-a01c-54949018262e",
     "titulo": "A Revolta de Atlas",
-    "autor": "",
+    "autor": "Ayn Rand",
     "narrador": "",
     "genero": "",
     "duracao": "63h 53min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/cfe8d29b-5bf6-4927-a01c-54949018262e.jpg",
-    "descricao": "Ayn Rand"
+    "descricao": ""
   },
   {
     "id": "982234ce-5d39-4416-b6eb-8142197e7907",
     "titulo": "A Rosa da Meia-noite",
-    "autor": "",
+    "autor": "Lucinda Riley",
     "narrador": "",
     "genero": "",
     "duracao": "22h 53min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/982234ce-5d39-4416-b6eb-8142197e7907.jpg",
-    "descricao": "Lucinda Riley"
+    "descricao": ""
   },
   {
     "id": "d6ef29bf-7975-4a14-a149-13e3058ec87d",
@@ -13370,14 +13370,14 @@
   {
     "id": "3489bb2c-ca46-40a9-80be-58d09fa18969",
     "titulo": "A Sala das Borboletas",
-    "autor": "",
+    "autor": "Lucinda Riley",
     "narrador": "",
     "genero": "",
     "duracao": "20h 14min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/3489bb2c-ca46-40a9-80be-58d09fa18969.jpg",
-    "descricao": "Lucinda Riley"
+    "descricao": ""
   },
   {
     "id": "0454c565-1233-46b7-ba75-fd4bddae45d3",
@@ -13394,14 +13394,14 @@
   {
     "id": "10f3a030-ed47-45e8-9b11-720fe67a9bea",
     "titulo": "A Sete Chaves",
-    "autor": "",
+    "autor": "Freida McFadden",
     "narrador": "",
     "genero": "",
     "duracao": "8h 35min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/10f3a030-ed47-45e8-9b11-720fe67a9bea.jpg",
-    "descricao": "Freida McFadden"
+    "descricao": ""
   },
   {
     "id": "268caaad-9432-4937-a9e4-8391b36d5143",
@@ -13418,26 +13418,26 @@
   {
     "id": "f376375d-3b19-4b7f-9cef-ccf36c2f9532",
     "titulo": "A Sutil Arte de Ligar o Foda-se",
-    "autor": "",
+    "autor": "Mark Manson",
     "narrador": "",
     "genero": "",
     "duracao": "4h 49min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f376375d-3b19-4b7f-9cef-ccf36c2f9532.jpg",
-    "descricao": " Mark Manson"
+    "descricao": ""
   },
   {
     "id": "a229ccd5-0341-4288-b133-3c01e00eed13",
     "titulo": "A Torre de Ouro",
-    "autor": "",
+    "autor": "Holly Black, Cassandra Clare",
     "narrador": "",
     "genero": "",
     "duracao": "6h 09min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/a229ccd5-0341-4288-b133-3c01e00eed13.jpg",
-    "descricao": "Holly Black, Cassandra Clare"
+    "descricao": ""
   },
   {
     "id": "71dc41de-2ef3-42b3-9aee-dcd29f999b44",
@@ -13550,26 +13550,26 @@
   {
     "id": "994be13d-1d19-4617-920d-3b4e109c713d",
     "titulo": "A Viagem de Mundo",
-    "autor": "",
+    "autor": "Caio Tozzi",
     "narrador": "",
     "genero": "",
     "duracao": "4h 56min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/994be13d-1d19-4617-920d-3b4e109c713d.jpg",
-    "descricao": "Caio Tozzi"
+    "descricao": ""
   },
   {
     "id": "6e7bd61d-153c-4997-935e-475856f377d4",
     "titulo": "A Vida Mentirosa dos Adultos",
-    "autor": "",
+    "autor": "Elena Ferrante",
     "narrador": "",
     "genero": "",
     "duracao": "12h 20min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/6e7bd61d-153c-4997-935e-475856f377d4.jpg",
-    "descricao": "Elena Ferrante"
+    "descricao": ""
   },
   {
     "id": "5f274d97-f405-4a55-a948-d72c94a5568a",
@@ -13586,163 +13586,163 @@
   {
     "id": "99831dc7-9f03-4331-a915-335d74c82c7b",
     "titulo": "A Vila dos Tecidos",
-    "autor": "",
+    "autor": "Anne Jacobs",
     "narrador": "",
     "genero": "",
     "duracao": "23h 23min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/99831dc7-9f03-4331-a915-335d74c82c7b.jpg",
-    "descricao": "Anne Jacobs"
+    "descricao": ""
   },
   {
     "id": "6d168308-57cd-49ae-bf39-841506a4544d",
     "titulo": "A Vingança do Cupido",
-    "autor": "",
+    "autor": "Wibke Brueggemann",
     "narrador": "",
     "genero": "",
     "duracao": "10h 18min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/6d168308-57cd-49ae-bf39-841506a4544d.jpg",
-    "descricao": "Wibke Brueggemann"
+    "descricao": ""
   },
   {
     "id": "c541c9ad-7050-4971-b7fe-bf0577e1aa17",
     "titulo": "A viúva silenciosa",
-    "autor": "",
+    "autor": "Sidney Sheldon, Tilly Bagshawe",
     "narrador": "",
     "genero": "",
     "duracao": "15h 07min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/c541c9ad-7050-4971-b7fe-bf0577e1aa17.jpg",
-    "descricao": "Sidney Sheldon & Tilly Bagshawe"
+    "descricao": ""
   },
   {
     "id": "9832e53b-ec88-42aa-b28e-08bd6df7c98d",
     "titulo": "A Voz que Ninguém Escutou",
-    "autor": "",
+    "autor": "Renan Silva",
     "narrador": "",
     "genero": "",
     "duracao": "8h 08min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/9832e53b-ec88-42aa-b28e-08bd6df7c98d.jpg",
-    "descricao": "Renan Silva"
+    "descricao": ""
   },
   {
     "id": "cf29beba-edc8-48b4-9304-8fdfc648ffec",
     "titulo": "A Vítima Perfeita",
-    "autor": "",
+    "autor": "Sophie Hannah",
     "narrador": "",
     "genero": "",
     "duracao": "12h 15min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/cf29beba-edc8-48b4-9304-8fdfc648ffec.jpg",
-    "descricao": "Sophie Hannah"
+    "descricao": ""
   },
   {
     "id": "772430cf-05dc-4076-af55-e9251b7321bc",
     "titulo": "A Árvore dos Anjos",
-    "autor": "",
+    "autor": "Lucinda Riley",
     "narrador": "",
     "genero": "",
     "duracao": "21h 03min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/772430cf-05dc-4076-af55-e9251b7321bc.jpg",
-    "descricao": "Lucinda Riley"
+    "descricao": ""
   },
   {
     "id": "8fce6c2f-7aec-4699-a66c-e205b7d5d4cd",
     "titulo": "A Última Festa",
-    "autor": "",
+    "autor": "Lucy Foley",
     "narrador": "",
     "genero": "",
     "duracao": "11h 17min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8fce6c2f-7aec-4699-a66c-e205b7d5d4cd.jpg",
-    "descricao": "Lucy Foley"
+    "descricao": ""
   },
   {
     "id": "42a4a7d4-01c4-45c8-86ce-1b57eddb5467",
     "titulo": "A Última Viagem do Lusitania",
-    "autor": "",
+    "autor": "Erik Larson",
     "narrador": "",
     "genero": "",
     "duracao": "15h 48min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/42a4a7d4-01c4-45c8-86ce-1b57eddb5467.jpg",
-    "descricao": "Erik Larson"
+    "descricao": ""
   },
   {
     "id": "2bd5816e-a5ea-4612-8af1-7d05172a2345",
     "titulo": "Admirável Mundo Novo",
-    "autor": "",
+    "autor": "Aldous Huxley",
     "narrador": "",
     "genero": "",
     "duracao": "8h 37min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/2bd5816e-a5ea-4612-8af1-7d05172a2345.jpg",
-    "descricao": "Aldous Huxley"
+    "descricao": ""
   },
   {
     "id": "d60eedcf-5a8f-4f26-8791-fc3e5be14367",
     "titulo": "Alice no País das Maravilhas",
-    "autor": "",
+    "autor": "Lewis Carroll",
     "narrador": "",
     "genero": "",
     "duracao": "3h 58min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d60eedcf-5a8f-4f26-8791-fc3e5be14367.jpg",
-    "descricao": "Lewis Carroll"
+    "descricao": ""
   },
   {
     "id": "af941638-78c9-4acc-974b-0cd727cd5912",
     "titulo": "Amor & Azeitonas",
-    "autor": "",
+    "autor": "Jenna Evans Welch",
     "narrador": "",
     "genero": "",
     "duracao": "15h 35min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/af941638-78c9-4acc-974b-0cd727cd5912.jpg",
-    "descricao": "Jenna Evans Welch"
+    "descricao": ""
   },
   {
     "id": "8be9abc9-445f-42e9-be78-112862aa72c8",
     "titulo": "Amor & Gelato",
-    "autor": "",
+    "autor": "Jenna Evans Welch",
     "narrador": "",
     "genero": "",
     "duracao": "9h 44min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8be9abc9-445f-42e9-be78-112862aa72c8.jpg",
-    "descricao": "Jenna Evans Welch"
+    "descricao": ""
   },
   {
     "id": "682a96e6-6045-4813-8945-e07173addb29",
     "titulo": "Amor & Sorte",
-    "autor": "",
+    "autor": "Jenna Evans Welch",
     "narrador": "",
     "genero": "",
     "duracao": "8h 36min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/682a96e6-6045-4813-8945-e07173addb29.jpg",
-    "descricao": "Jenna Evans Welch"
+    "descricao": ""
   },
   {
     "id": "b0d33c9e-652a-474d-b869-3eca4208ee61",
-    "titulo": "Amor(es) Verdadeiro(s) -Taylor Jenkins Reid",
-    "autor": "",
+    "titulo": "Amor(es) Verdadeiro(s)",
+    "autor": "Taylor Jenkins Reid",
     "narrador": "",
     "genero": "",
     "duracao": "12h 11min",
@@ -13754,14 +13754,14 @@
   {
     "id": "1a64c2d4-bdce-4ba9-aed9-d2bf0aea16e0",
     "titulo": "Animais Fantásticos e Onde Habitam",
-    "autor": "",
+    "autor": "J.K. Rowling",
     "narrador": "",
     "genero": "",
     "duracao": "3h 21min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1a64c2d4-bdce-4ba9-aed9-d2bf0aea16e0.jpg",
-    "descricao": "O Roteiro Original - J.K. Rowling"
+    "descricao": "O Roteiro Original"
   },
   {
     "id": "d3d92e44-6e28-4527-b5d9-615b0374c2d6",
@@ -13790,50 +13790,50 @@
   {
     "id": "e56cb22f-ae56-45e6-b7c4-b05cb38cfff9",
     "titulo": "Apenas Amigos",
-    "autor": "",
+    "autor": "Abby Jimenez",
     "narrador": "",
     "genero": "",
     "duracao": "11h 10min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/e56cb22f-ae56-45e6-b7c4-b05cb38cfff9.jpg",
-    "descricao": "Abby Jimenez"
+    "descricao": ""
   },
   {
     "id": "def516f7-5e44-4a46-a7df-e9c74d7615e5",
-    "titulo": "Ariano Suassuna",
-    "autor": "",
+    "titulo": "Auto da Compadecida",
+    "autor": "Ariano Suassuna",
     "narrador": "",
     "genero": "",
     "duracao": "2h 45min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/def516f7-5e44-4a46-a7df-e9c74d7615e5.jpg",
-    "descricao": "Auto da compadecida"
+    "descricao": ""
   },
   {
     "id": "1340da05-2ed1-4e37-a97d-f9ab6b7e85f1",
     "titulo": "Armada",
-    "autor": "",
+    "autor": "Ernest Cline",
     "narrador": "",
     "genero": "",
     "duracao": "12h 03min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1340da05-2ed1-4e37-a97d-f9ab6b7e85f1.jpg",
-    "descricao": "Ernest Cline"
+    "descricao": ""
   },
   {
     "id": "4329c244-1d4b-4615-9f38-75f0479cccf7",
     "titulo": "As aventuras de Tom Sawyer",
-    "autor": "",
+    "autor": "Mark Twain",
     "narrador": "",
     "genero": "",
     "duracao": "6h 38min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/4329c244-1d4b-4615-9f38-75f0479cccf7.jpg",
-    "descricao": "Mark Twain"
+    "descricao": ""
   },
   {
     "id": "b70ddfc8-f54a-4113-bd37-317652459795",
@@ -13850,19 +13850,19 @@
   {
     "id": "121b93b9-5bd8-4b13-98df-d20d152b3ba6",
     "titulo": "As Crônicas de Bane",
-    "autor": "",
+    "autor": "Cassandra Clare, Sarah Rees Brennan, Maureen Johnson",
     "narrador": "",
     "genero": "",
     "duracao": "12h 11min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/121b93b9-5bd8-4b13-98df-d20d152b3ba6.jpg",
-    "descricao": "Cassandra Clare"
+    "descricao": ""
   },
   {
     "id": "06006316-1902-4967-b30a-5323286825ed",
     "titulo": "As espiãs do Dia D",
-    "autor": "",
+    "autor": "Sarah Rose",
     "narrador": "",
     "genero": "",
     "duracao": "18h 45min",
@@ -13874,103 +13874,103 @@
   {
     "id": "50758a07-c4cc-43b3-8163-df02a590cea8",
     "titulo": "As Filhas da Vila dos Tecidos",
-    "autor": "",
+    "autor": "Anne Jacobs",
     "narrador": "",
     "genero": "",
     "duracao": "24h 18min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/50758a07-c4cc-43b3-8163-df02a590cea8.jpg",
-    "descricao": "Anne Jacobs"
+    "descricao": ""
   },
   {
     "id": "0dc5a535-621e-4fd8-8bf3-7f0a3c784656",
     "titulo": "As Flores do Mal",
-    "autor": "",
+    "autor": "Charles Baudelaire",
     "narrador": "",
     "genero": "",
     "duracao": "3h 34min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/0dc5a535-621e-4fd8-8bf3-7f0a3c784656.jpg",
-    "descricao": "Charles baudelaire"
+    "descricao": ""
   },
   {
     "id": "1cece67d-faac-4023-bdba-8c52a3c740e7",
     "titulo": "As Heroínas",
-    "autor": "",
+    "autor": "Kristin Hannah",
     "narrador": "",
     "genero": "",
     "duracao": "15h 50min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1cece67d-faac-4023-bdba-8c52a3c740e7.jpg",
-    "descricao": "Kristin Hannah"
+    "descricao": ""
   },
   {
     "id": "d908db13-014b-4ca9-be66-4c33ec42ffce",
     "titulo": "As Inseparáveis",
-    "autor": "",
+    "autor": "Simone de Beauvoir",
     "narrador": "",
     "genero": "",
     "duracao": "3h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d908db13-014b-4ca9-be66-4c33ec42ffce.jpg",
-    "descricao": "Simone de Beauvoir"
+    "descricao": ""
   },
   {
     "id": "64ee1a0c-35f5-4398-b36d-acea4be7ff43",
     "titulo": "As Minas de Salomão",
-    "autor": "",
+    "autor": "H. Rider Haggard",
     "narrador": "",
     "genero": "",
     "duracao": "8h 36min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/64ee1a0c-35f5-4398-b36d-acea4be7ff43.jpg",
-    "descricao": "Rider Haggard"
+    "descricao": ""
   },
   {
     "id": "a81afcb9-1e9d-491e-85db-f9c5f5a55ce4",
     "titulo": "As Quatro Estações",
-    "autor": "",
+    "autor": "Diversos Autores",
     "narrador": "",
     "genero": "",
     "duracao": "57min",
     "serie": "As Quatro Estações",
     "adicionado_em": "2025-07-26",
     "capa": "capas/a81afcb9-1e9d-491e-85db-f9c5f5a55ce4.jpg",
-    "descricao": "Outono - Diversos Autores"
+    "descricao": "Outono"
   },
   {
     "id": "faedbf39-c6ed-4ef8-9d78-d31c0a839e16",
     "titulo": "As Religiões que o Mundo Esqueceu",
-    "autor": "",
+    "autor": "Pedro Paulo Funari",
     "narrador": "",
     "genero": "",
     "duracao": "7h 59min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/faedbf39-c6ed-4ef8-9d78-d31c0a839e16.jpg",
-    "descricao": "Pedro Paulo Funari"
+    "descricao": ""
   },
   {
     "id": "5a9d95de-75eb-4be3-ac31-ce66161a3614",
     "titulo": "As Vantagens de Ser Invisível",
-    "autor": "",
+    "autor": "Stephen Chbosky",
     "narrador": "",
     "genero": "",
     "duracao": "6h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/5a9d95de-75eb-4be3-ac31-ce66161a3614.jpg",
-    "descricao": "Stephen Chbosky"
+    "descricao": ""
   },
   {
     "id": "0cd1d663-fff1-43ed-98fe-2db64cc2591c",
     "titulo": "As Viagens de Gulliver",
-    "autor": "",
+    "autor": "Jonathan Swift",
     "narrador": "",
     "genero": "",
     "duracao": "1h 53min",
@@ -13982,14 +13982,14 @@
   {
     "id": "95aa9d14-8476-4d4b-a9b3-bbe0d580089d",
     "titulo": "As Viúvas",
-    "autor": "",
+    "autor": "Lynda La Plante",
     "narrador": "",
     "genero": "",
     "duracao": "14h 04min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/95aa9d14-8476-4d4b-a9b3-bbe0d580089d.jpg",
-    "descricao": "Lynda La Plante"
+    "descricao": ""
   },
   {
     "id": "75d05b16-da6f-4554-bd76-3aea452b88df",
@@ -14018,14 +14018,14 @@
   {
     "id": "82d5b810-9fe2-44b7-baac-0c5d83dc56bd",
     "titulo": "Assim Falou Zaratustra",
-    "autor": "",
+    "autor": "Friedrich Nietzsche",
     "narrador": "",
     "genero": "",
     "duracao": "13h 17min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/82d5b810-9fe2-44b7-baac-0c5d83dc56bd.jpg",
-    "descricao": "Friedrich Nietzsche"
+    "descricao": ""
   },
   {
     "id": "64025ee4-dd59-40f5-8903-d8361ea87318",
@@ -14042,14 +14042,14 @@
   {
     "id": "1412a4b0-3f78-437f-a6a6-b9917d80b0be",
     "titulo": "Astrid Parker Nunca Falha",
-    "autor": "",
+    "autor": "Ashley Herring Blake",
     "narrador": "",
     "genero": "",
     "duracao": "12h 17min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1412a4b0-3f78-437f-a6a6-b9917d80b0be.jpg",
-    "descricao": "Ashley Herring Blake"
+    "descricao": ""
   },
   {
     "id": "ec851947-591d-4d75-b914-284671902eae",
@@ -14066,14 +14066,14 @@
   {
     "id": "f59d24fe-b547-4503-9625-a31fffdc721d",
     "titulo": "Através do Espelho",
-    "autor": "",
+    "autor": "Jostein Gaarder",
     "narrador": "",
     "genero": "",
     "duracao": "3h 43min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f59d24fe-b547-4503-9625-a31fffdc721d.jpg",
-    "descricao": "Jostein Gaarder"
+    "descricao": ""
   },
   {
     "id": "227f1ecd-eba0-4b22-ad75-d846d983b9a8",
@@ -14090,14 +14090,14 @@
   {
     "id": "b3cb6011-509c-473b-a897-132c754a571d",
     "titulo": "Até o Ultimo de Nós",
-    "autor": "",
+    "autor": "Freida McFadden",
     "narrador": "",
     "genero": "",
     "duracao": "7h 19min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/b3cb6011-509c-473b-a897-132c754a571d.jpg",
-    "descricao": "Freida McFadden"
+    "descricao": ""
   },
   {
     "id": "2758eeeb-9504-492a-82b4-a0ed45dadba7",
@@ -14114,14 +14114,14 @@
   {
     "id": "95017bb0-3ef5-4f69-b47f-87647ab7fa8a",
     "titulo": "Beleza Perdida",
-    "autor": "",
+    "autor": "Amy Harmon",
     "narrador": "",
     "genero": "",
     "duracao": "10h 37min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/95017bb0-3ef5-4f69-b47f-87647ab7fa8a.jpg",
-    "descricao": "Amy Harmon"
+    "descricao": ""
   },
   {
     "id": "242fcc80-f7d3-46d4-b0ab-ab95f0d4082d",
@@ -14138,38 +14138,38 @@
   {
     "id": "c3472e89-d10b-4152-b81c-5c381c30e4d2",
     "titulo": "Bem-vindos à Livraria Hyunam-dong",
-    "autor": "",
+    "autor": "Hwang Bo-reum",
     "narrador": "",
     "genero": "",
     "duracao": "7h 53min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/hero-library.svg",
-    "descricao": "Hwang Bo-reum"
+    "descricao": ""
   },
   {
     "id": "08674193-58e2-49bb-9422-915bff686e3a",
     "titulo": "Bilionários Nazistas",
-    "autor": "",
+    "autor": "David de Jong",
     "narrador": "",
     "genero": "",
     "duracao": "14h 53min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/08674193-58e2-49bb-9422-915bff686e3a.jpg",
-    "descricao": "David de Jong"
+    "descricao": ""
   },
   {
     "id": "09a42f14-fdd7-4c2f-ba32-63a10bfb612f",
     "titulo": "Billy Summers",
-    "autor": "",
+    "autor": "Stephen King",
     "narrador": "",
     "genero": "",
     "duracao": "16h 42min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/09a42f14-fdd7-4c2f-ba32-63a10bfb612f.jpg",
-    "descricao": "Stephen King"
+    "descricao": ""
   },
   {
     "id": "d9e5d0c2-41c0-4f1f-b6de-6395ec34d040",
@@ -14185,32 +14185,32 @@
   },
   {
     "id": "1810c4f7-7a64-458b-9675-2235495ad7fb",
-    "titulo": "Boston boys",
-    "autor": "",
+    "titulo": "Boston Boys",
+    "autor": "Giulia Paim",
     "narrador": "",
     "genero": "",
     "duracao": "10h 13min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1810c4f7-7a64-458b-9675-2235495ad7fb.jpg",
-    "descricao": ""
+    "descricao": "Vol. 01"
   },
   {
     "id": "50b43def-303a-4c69-a214-d1b377b4b216",
     "titulo": "Boston Boys",
-    "autor": "",
+    "autor": "Giulia Paim",
     "narrador": "",
     "genero": "",
     "duracao": "10h 13min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/50b43def-303a-4c69-a214-d1b377b4b216.jpg",
-    "descricao": "Vol. 01 - Giulia Paim"
+    "descricao": "Vol. 01"
   },
   {
     "id": "325f025f-621a-4f30-a510-9d146b7e6546",
     "titulo": "Boston Boys",
-    "autor": "",
+    "autor": "Giulia Paim",
     "narrador": "",
     "genero": "",
     "duracao": "8h 34min",
@@ -14222,14 +14222,14 @@
   {
     "id": "63c69e4a-347c-4793-adaf-06982c89fd68",
     "titulo": "Brancura",
-    "autor": "",
+    "autor": "Jon Fosse",
     "narrador": "",
     "genero": "",
     "duracao": "1h 46min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/63c69e4a-347c-4793-adaf-06982c89fd68.jpg",
-    "descricao": " Jon Fosse"
+    "descricao": ""
   },
   {
     "id": "2d3473a2-19c1-4e6b-a88b-1df8b61dc79b",
@@ -14270,50 +14270,50 @@
   {
     "id": "67c1ca26-610d-4bdd-964e-e33954325d55",
     "titulo": "Caderno Proibido",
-    "autor": "",
+    "autor": "Alba de Céspedes",
     "narrador": "",
     "genero": "",
     "duracao": "10h 25min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/67c1ca26-610d-4bdd-964e-e33954325d55.jpg",
-    "descricao": "Alba de Céspedes"
+    "descricao": ""
   },
   {
     "id": "3565577f-fb3d-49a4-b2b5-8681d66a4a16",
     "titulo": "Cafés & Lendas",
-    "autor": "",
+    "autor": "Travis Baldree",
     "narrador": "",
     "genero": "",
     "duracao": "9h 32min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/3565577f-fb3d-49a4-b2b5-8681d66a4a16.jpg",
-    "descricao": "Travis Baldree"
+    "descricao": ""
   },
   {
     "id": "4f1595f2-bea6-4ae2-97b5-9cd88cdc8e20",
-    "titulo": "Camilla Läckberg",
-    "autor": "",
+    "titulo": "A Gaiola de Ouro",
+    "autor": "Camilla Läckberg",
     "narrador": "",
     "genero": "",
     "duracao": "11h 44min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/4f1595f2-bea6-4ae2-97b5-9cd88cdc8e20.jpg",
-    "descricao": "A Gaiola de Ouro"
+    "descricao": ""
   },
   {
     "id": "162c66bb-a3c1-4a43-9584-9007ca15823b",
-    "titulo": "Camilla Läckberg",
-    "autor": "",
+    "titulo": "Asas de Prata",
+    "autor": "Camilla Läckberg",
     "narrador": "",
     "genero": "",
     "duracao": "9h 05min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/162c66bb-a3c1-4a43-9584-9007ca15823b.jpg",
-    "descricao": "Asas de Prata"
+    "descricao": ""
   },
   {
     "id": "e3967acc-61ac-42e8-bc7d-7cf6968f2a58",
@@ -14330,38 +14330,38 @@
   {
     "id": "bbf97480-adfb-4b2b-9b9d-73390fe6c41e",
     "titulo": "Capitães da Areia",
-    "autor": "",
+    "autor": "Jorge Amado",
     "narrador": "",
     "genero": "",
     "duracao": "8h 26min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/bbf97480-adfb-4b2b-9b9d-73390fe6c41e.jpg",
-    "descricao": "Jorge Amado"
+    "descricao": ""
   },
   {
     "id": "8767a79c-f5ec-465e-8df5-ea9c528ed95c",
     "titulo": "Carrie a Estranha",
-    "autor": "",
+    "autor": "Stephen King",
     "narrador": "",
     "genero": "",
     "duracao": "7h 10min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8767a79c-f5ec-465e-8df5-ea9c528ed95c.jpg",
-    "descricao": "Stephen King"
+    "descricao": ""
   },
   {
     "id": "8ab7a4c6-e28d-4714-adc6-ba44b5ea8eec",
     "titulo": "Casta",
-    "autor": "",
+    "autor": "Isabel Wilkerson",
     "narrador": "",
     "genero": "",
     "duracao": "15h 39min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8ab7a4c6-e28d-4714-adc6-ba44b5ea8eec.jpg",
-    "descricao": "As Origens de Nosso Mal-Estar - Isabel Wilkerson"
+    "descricao": "As Origens de Nosso Mal-Estar"
   },
   {
     "id": "b14ecd51-4b6b-4799-be6a-809076e6117d",
@@ -14378,26 +14378,26 @@
   {
     "id": "85167dfc-21c1-493a-a8a2-2dceb576f92e",
     "titulo": "Caçadores de Bruxas (Dragões de Éter Vol. 1)",
-    "autor": "",
+    "autor": "Raphael Draccon",
     "narrador": "",
     "genero": "",
     "duracao": "16h 00min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/85167dfc-21c1-493a-a8a2-2dceb576f92e.jpg",
-    "descricao": "Raphael Draccon"
+    "descricao": ""
   },
   {
     "id": "61682e6f-5f3b-46dc-a6d9-fcf17c892d16",
     "titulo": "Chibineko",
-    "autor": "",
+    "autor": "Yuta Takahashi",
     "narrador": "",
     "genero": "",
     "duracao": "10h 23min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/61682e6f-5f3b-46dc-a6d9-fcf17c892d16.jpg",
-    "descricao": "O Restaurante das Memórias Inesquecíveis  - Yuta Takahashi"
+    "descricao": "O Restaurante das Memórias Inesquecíveis"
   },
   {
     "id": "8458b82c-1071-4770-bc9d-2a27c4c44aea",
@@ -14426,26 +14426,26 @@
   {
     "id": "445f723f-87f6-446e-8abd-042cc0e0101a",
     "titulo": "Clube da Luta",
-    "autor": "",
+    "autor": "Chuck Palahniuk",
     "narrador": "",
     "genero": "",
     "duracao": "6h 04min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/445f723f-87f6-446e-8abd-042cc0e0101a.jpg",
-    "descricao": "Chuck Palahniuk"
+    "descricao": ""
   },
   {
     "id": "ed6a6120-ec01-4aae-911f-466551236c99",
     "titulo": "Coelho maldito",
-    "autor": "",
+    "autor": "Bora Chung",
     "narrador": "",
     "genero": "",
     "duracao": "7h 02min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/ed6a6120-ec01-4aae-911f-466551236c99.jpg",
-    "descricao": "Bora Chung"
+    "descricao": ""
   },
   {
     "id": "2dba5bea-e305-46c3-a506-50d6e038a2ab",
@@ -14474,14 +14474,14 @@
   {
     "id": "63852a61-76a6-4581-97e5-5c0f7b5bfdf1",
     "titulo": "Coma Comigo",
-    "autor": "",
+    "autor": "Sarah Skov",
     "narrador": "",
     "genero": "",
     "duracao": "41min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/63852a61-76a6-4581-97e5-5c0f7b5bfdf1.jpg",
-    "descricao": "Um Conto Erótico- LUST de Sarah Skov"
+    "descricao": "Um Conto Erótico - LUST"
   },
   {
     "id": "652bf7ed-1122-42ca-a273-b0ca3f00380b",
@@ -14498,38 +14498,38 @@
   {
     "id": "027d0aca-0611-46f7-a9ca-975f8ebfaa92",
     "titulo": "Como fazer alguém gostar de você em 90 segundos",
-    "autor": "",
+    "autor": "Nicholas Boothman",
     "narrador": "",
     "genero": "",
     "duracao": "5h 12min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/027d0aca-0611-46f7-a9ca-975f8ebfaa92.jpg",
-    "descricao": "Nicholas Boothman"
+    "descricao": ""
   },
   {
     "id": "d3180ca4-542e-4038-9847-ad359e37cabf",
     "titulo": "Como Fazer Amigos e Influenciar Pessoas",
-    "autor": "",
+    "autor": "Dale Carnegie",
     "narrador": "",
     "genero": "",
     "duracao": "9h 47min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d3180ca4-542e-4038-9847-ad359e37cabf.jpg",
-    "descricao": "Dale Carnegie"
+    "descricao": ""
   },
   {
     "id": "2edcff0d-b6f3-4cb3-a413-896d7c9356eb",
     "titulo": "Como o Rei de Elfhame Aprendeu a Odiar Histórias",
-    "autor": "",
+    "autor": "Holly Black",
     "narrador": "",
     "genero": "",
     "duracao": "2h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/2edcff0d-b6f3-4cb3-a413-896d7c9356eb.jpg",
-    "descricao": "Holly Black"
+    "descricao": ""
   },
   {
     "id": "1efb81b8-1fc3-49fd-8658-a3ffce918d78",
@@ -14558,38 +14558,38 @@
   {
     "id": "d0fc3755-678b-463b-819a-56f60833c47e",
     "titulo": "Confia, Cria & Posta",
-    "autor": "",
+    "autor": "Letícia Imai",
     "narrador": "",
     "genero": "",
     "duracao": "2h 42min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d0fc3755-678b-463b-819a-56f60833c47e.jpg",
-    "descricao": "Letícia Imai"
+    "descricao": ""
   },
   {
     "id": "8f672b4a-867a-45d2-ba5a-284985196181",
     "titulo": "Confie em Mim",
-    "autor": "",
+    "autor": "Harlan Coben",
     "narrador": "",
     "genero": "",
     "duracao": "13h 16min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8f672b4a-867a-45d2-ba5a-284985196181.jpg",
-    "descricao": "Harlan Coben"
+    "descricao": ""
   },
   {
     "id": "9b02b558-e86d-4a92-ba0a-6282c8461889",
     "titulo": "Confissões",
-    "autor": "",
+    "autor": "Santo Agostinho",
     "narrador": "",
     "genero": "",
     "duracao": "14h 13min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/9b02b558-e86d-4a92-ba0a-6282c8461889.jpg",
-    "descricao": "Santo Agostinho"
+    "descricao": ""
   },
   {
     "id": "976ca168-077f-4b6a-836f-a5494657df0d",
@@ -14630,14 +14630,14 @@
   {
     "id": "d31a4280-082d-451f-86ef-b8c3ee809461",
     "titulo": "Contos de Fadas Australianos",
-    "autor": "",
+    "autor": "James Hume-Cook",
     "narrador": "",
     "genero": "",
     "duracao": "4h 15min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d31a4280-082d-451f-86ef-b8c3ee809461.jpg",
-    "descricao": "James Hume-Cook"
+    "descricao": ""
   },
   {
     "id": "74a43d2f-df03-4409-a372-939895ca348b",
@@ -14678,14 +14678,14 @@
   {
     "id": "ba06be11-9861-489c-94d0-fc9a0724e689",
     "titulo": "Contos Eróticos de Paris",
-    "autor": "",
+    "autor": "Anne-Marie Villefranche",
     "narrador": "",
     "genero": "",
     "duracao": "13h 39min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/ba06be11-9861-489c-94d0-fc9a0724e689.jpg",
-    "descricao": "Anne-Marie Villefranche"
+    "descricao": ""
   },
   {
     "id": "358a21ff-2f9d-4bee-9b5a-39c4e30c67cc",
@@ -14714,14 +14714,14 @@
   {
     "id": "735d5ea3-5636-455b-9ae0-0f4e6f724b73",
     "titulo": "Coraline",
-    "autor": "",
+    "autor": "Neil Gaiman",
     "narrador": "",
     "genero": "",
     "duracao": "3h 59min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/735d5ea3-5636-455b-9ae0-0f4e6f724b73.jpg",
-    "descricao": "Neil Gaiman"
+    "descricao": ""
   },
   {
     "id": "e8729f1e-5b95-4040-8d88-72eebb6975c7",
@@ -14737,8 +14737,8 @@
   },
   {
     "id": "4c3ad421-fe7e-45a5-a01b-7d43f9367795",
-    "titulo": "Correndo Descalça Amy Harmon",
-    "autor": "",
+    "titulo": "Correndo Descalça",
+    "autor": "Amy Harmon",
     "narrador": "",
     "genero": "",
     "duracao": "11h 41min",
@@ -14762,62 +14762,62 @@
   {
     "id": "8197e307-4d09-4011-8132-0033bcdbeb89",
     "titulo": "Cosmos",
-    "autor": "",
+    "autor": "Carl Sagan",
     "narrador": "",
     "genero": "",
     "duracao": "15h 43min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8197e307-4d09-4011-8132-0033bcdbeb89.jpg",
-    "descricao": "Carl Sagan"
+    "descricao": ""
   },
   {
     "id": "9f6d50c9-b453-46a1-b422-95b85e39c513",
     "titulo": "Couro e Rouxinol",
-    "autor": "",
+    "autor": "Brynne Weaver",
     "narrador": "",
     "genero": "",
     "duracao": "13h 11min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/9f6d50c9-b453-46a1-b422-95b85e39c513.jpg",
-    "descricao": "Trilogia Morrendo de Amor 2 - Brynne Weaver"
+    "descricao": "Trilogia Morrendo de Amor - Livro 2"
   },
   {
     "id": "0be073aa-bddb-48b3-be39-a0c13657fc23",
     "titulo": "Crepúsculo",
-    "autor": "",
+    "autor": "Stephenie Meyer",
     "narrador": "",
     "genero": "",
     "duracao": "14h 49min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/0be073aa-bddb-48b3-be39-a0c13657fc23.jpg",
-    "descricao": "Stephenie Meyer"
+    "descricao": ""
   },
   {
     "id": "e8b4fa91-0b2f-417b-9bce-1d1b6ada8ab1",
     "titulo": "Crepúsculo dos Ídolos",
-    "autor": "",
+    "autor": "Friedrich Nietzsche",
     "narrador": "",
     "genero": "",
     "duracao": "3h 30min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/e8b4fa91-0b2f-417b-9bce-1d1b6ada8ab1.jpg",
-    "descricao": "Friedrich Nietzsche"
+    "descricao": ""
   },
   {
     "id": "8c2a5804-e88c-4d17-a29c-9789e62bb8da",
     "titulo": "Criaturas Impossíveis",
-    "autor": "",
+    "autor": "Katherine Rundell",
     "narrador": "",
     "genero": "",
     "duracao": "7h 30min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8c2a5804-e88c-4d17-a29c-9789e62bb8da.jpg",
-    "descricao": "Katherine Rundell"
+    "descricao": ""
   },
   {
     "id": "477e8a47-e2ba-40c6-97b6-4918b47ef293",
@@ -14834,14 +14834,14 @@
   {
     "id": "99962d52-54ff-41d2-bc3d-8931d39679ca",
     "titulo": "Cruzeiro de Mentirosos",
-    "autor": "",
+    "autor": "Julie Pedrosa",
     "narrador": "",
     "genero": "",
     "duracao": "6h 20min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/99962d52-54ff-41d2-bc3d-8931d39679ca.jpg",
-    "descricao": "Julie Pedrosa"
+    "descricao": ""
   },
   {
     "id": "7cb74aa6-d819-4a57-b27d-1084e9be9923",
@@ -14858,26 +14858,26 @@
   {
     "id": "ff9e7603-de32-41dc-81b6-ed2eaa447a1a",
     "titulo": "Cutelo e Corvo",
-    "autor": "",
+    "autor": "Brynne Weaver",
     "narrador": "",
     "genero": "",
     "duracao": "11h 20min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/ff9e7603-de32-41dc-81b6-ed2eaa447a1a.jpg",
-    "descricao": "Livro 1 - Trilogia Morrendo de Amor - Brynne Weaver"
+    "descricao": "Trilogia Morrendo de Amor - Livro 1"
   },
   {
     "id": "bebce1d9-24e8-4e1b-9420-8587fd26e458",
     "titulo": "Da Magia à Sedução",
-    "autor": "",
+    "autor": "Alice Hoffman",
     "narrador": "",
     "genero": "",
     "duracao": "9h 54min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/bebce1d9-24e8-4e1b-9420-8587fd26e458.jpg",
-    "descricao": "Alice Hoffman"
+    "descricao": ""
   },
   {
     "id": "7ac90e2a-c929-4599-bd30-3c50240819d5",
@@ -14894,14 +14894,14 @@
   {
     "id": "91a09e2f-79de-409f-a226-23b30a0c7ffd",
     "titulo": "Daqui a Cinco Anos",
-    "autor": "",
+    "autor": "Rebecca Serle",
     "narrador": "",
     "genero": "",
     "duracao": "8h 02min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/91a09e2f-79de-409f-a226-23b30a0c7ffd.jpg",
-    "descricao": "Rebecca Serle"
+    "descricao": ""
   },
   {
     "id": "a41ea3b7-1aee-4ced-b7d4-58bc43f37fc6",
@@ -14918,19 +14918,19 @@
   {
     "id": "17b9f4b0-f9a6-47c7-a7cd-b19c459c8922",
     "titulo": "Delilah Green não está nem aí",
-    "autor": "",
+    "autor": "Ashley Herring Blake",
     "narrador": "",
     "genero": "",
     "duracao": "12h 04min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/17b9f4b0-f9a6-47c7-a7cd-b19c459c8922.jpg",
-    "descricao": "Ashley Herring Blake"
+    "descricao": ""
   },
   {
     "id": "9f6a40a6-57c7-40dd-91aa-4ecc635fed95",
-    "titulo": "Delírios de Consumo na 5ª Avenida (Coleção Becky Bloom Vol. 2) Sophie Kinsella",
-    "autor": "",
+    "titulo": "Delírios de Consumo na 5ª Avenida (Coleção Becky Bloom Vol. 2)",
+    "autor": "Sophie Kinsella",
     "narrador": "",
     "genero": "",
     "duracao": "10h 18min",
@@ -14954,14 +14954,14 @@
   {
     "id": "533de7a7-94fa-4cdd-8256-8ac6989df889",
     "titulo": "Desejo Sombrio",
-    "autor": "",
+    "autor": "Christine Feehan",
     "narrador": "",
     "genero": "",
     "duracao": "16h 23min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/533de7a7-94fa-4cdd-8256-8ac6989df889.jpg",
-    "descricao": "Cárpatos - Livro 2 - Pavel Solomov"
+    "descricao": "<p>Identificação encontrada nos nomes dos arquivos: Pavel Solomov (função não confirmada).</p>"
   },
   {
     "id": "1e3affdc-7850-4baf-ad55-5e272fc3f3b5",
@@ -14978,62 +14978,62 @@
   {
     "id": "760c2f54-5ec6-4e80-be6b-94d27b09159e",
     "titulo": "Despertar da Chama Eterna",
-    "autor": "",
+    "autor": "Penn Cole",
     "narrador": "",
     "genero": "",
     "duracao": "14h 18min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/760c2f54-5ec6-4e80-be6b-94d27b09159e.jpg",
-    "descricao": "Penn Cole"
+    "descricao": ""
   },
   {
     "id": "d2da2524-1896-4be1-842e-5414728b3c89",
     "titulo": "Devoradores de Estrelas",
-    "autor": "",
+    "autor": "Andy Weir",
     "narrador": "",
     "genero": "",
     "duracao": "17h 26min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d2da2524-1896-4be1-842e-5414728b3c89.jpg",
-    "descricao": "Andy Weir"
+    "descricao": ""
   },
   {
     "id": "00c0ab56-b6ce-4132-84e0-f3c88556ca58",
     "titulo": "Diário de um Banana",
-    "autor": "",
+    "autor": "Jeff Kinney",
     "narrador": "",
     "genero": "",
     "duracao": "2h 47min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/00c0ab56-b6ce-4132-84e0-f3c88556ca58.jpg",
-    "descricao": "Vol. 1 - Um Romance em Quadrinhos - Jeff Kinney"
+    "descricao": "Vol. 1 - Um Romance em Quadrinhos"
   },
   {
     "id": "67b95895-76f3-4086-a082-cb540f525a1f",
     "titulo": "Diário De Uma Ansiosa ou Como Parei de me Sabotar",
-    "autor": "",
+    "autor": "Beth Evans",
     "narrador": "",
     "genero": "",
     "duracao": "2h 40min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/67b95895-76f3-4086-a082-cb540f525a1f.jpg",
-    "descricao": " Beth Evans"
+    "descricao": ""
   },
   {
     "id": "e0e5317b-0515-4dec-beaa-f91bfb3c742d",
     "titulo": "Dom Quixote (Volume Único)",
-    "autor": "",
+    "autor": "Miguel de Cervantes",
     "narrador": "",
     "genero": "",
     "duracao": "40h 01min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/e0e5317b-0515-4dec-beaa-f91bfb3c742d.jpg",
-    "descricao": "Miguel de Cervantes"
+    "descricao": ""
   },
   {
     "id": "eef2a179-905f-4a89-9a28-d591f8944efe",
@@ -15074,50 +15074,50 @@
   {
     "id": "951970c3-683d-497a-b371-a868e5a03c91",
     "titulo": "E o Vento Levou Volume 1",
-    "autor": "",
+    "autor": "Margaret Mitchell",
     "narrador": "",
     "genero": "",
     "duracao": "25h 03min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/951970c3-683d-497a-b371-a868e5a03c91.jpg",
-    "descricao": "Margaret Mitchell"
+    "descricao": ""
   },
   {
     "id": "33738d91-8aaa-45ff-b1d8-4f2736266cca",
     "titulo": "E o Vento Levou Volume 2",
-    "autor": "",
+    "autor": "Margaret Mitchell",
     "narrador": "",
     "genero": "",
     "duracao": "25h 47min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/33738d91-8aaa-45ff-b1d8-4f2736266cca.jpg",
-    "descricao": "Margaret Mitchell"
+    "descricao": ""
   },
   {
     "id": "77b09a1e-6e85-44a4-854d-0ab95d8955b4",
     "titulo": "Em busca de Cinderela",
-    "autor": "",
+    "autor": "Colleen Hoover",
     "narrador": "",
     "genero": "",
     "duracao": "4h 00min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/77b09a1e-6e85-44a4-854d-0ab95d8955b4.jpg",
-    "descricao": "Hopeless - Livro 2.5 - Collen Hoover"
+    "descricao": "Hopeless - Livro 2.5"
   },
   {
     "id": "70bbcac8-e6ba-445d-b26f-4048892ecbe6",
     "titulo": "Emma",
-    "autor": "",
+    "autor": "Jane Austen",
     "narrador": "",
     "genero": "",
     "duracao": "20h 39min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/70bbcac8-e6ba-445d-b26f-4048892ecbe6.jpg",
-    "descricao": "Jane Austen"
+    "descricao": ""
   },
   {
     "id": "2cf26842-b00e-41a3-a3db-d737afa6e5f2",
@@ -15158,14 +15158,14 @@
   {
     "id": "4ae23cb1-70a9-4a71-a59f-063c1c15e1f0",
     "titulo": "Espada de Vidro",
-    "autor": "",
+    "autor": "Victoria Aveyard",
     "narrador": "",
     "genero": "",
     "duracao": "16h 44min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/4ae23cb1-70a9-4a71-a59f-063c1c15e1f0.jpg",
-    "descricao": "Victoria Aveyard"
+    "descricao": ""
   },
   {
     "id": "f2840271-9d6e-4918-9307-948b67c644d1",
@@ -15182,38 +15182,38 @@
   {
     "id": "96b09346-6146-4bfa-a635-d33ef9c6b177",
     "titulo": "Eu sou dela",
-    "autor": "",
+    "autor": "Sara Ester",
     "narrador": "",
     "genero": "",
     "duracao": "8h 50min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/96b09346-6146-4bfa-a635-d33ef9c6b177.jpg",
-    "descricao": "Sara Ester - Em Busca do Amor, Livro 3"
+    "descricao": "Em Busca do Amor, Livro 3"
   },
   {
     "id": "19a8e078-4529-4206-b4e6-7cabf245ba9f",
     "titulo": "Eu Vou te Encontrar",
-    "autor": "",
+    "autor": "Harlan Coben",
     "narrador": "",
     "genero": "",
     "duracao": "10h 03min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/19a8e078-4529-4206-b4e6-7cabf245ba9f.jpg",
-    "descricao": "Harlan Coben"
+    "descricao": ""
   },
   {
     "id": "66391f59-e716-4d87-b817-c00e79a549c5",
     "titulo": "Eu, Robô",
-    "autor": "",
+    "autor": "Isaac Asimov",
     "narrador": "",
     "genero": "",
     "duracao": "9h 44min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/66391f59-e716-4d87-b817-c00e79a549c5.jpg",
-    "descricao": "Isaac Asimov"
+    "descricao": ""
   },
   {
     "id": "c96f6dd4-d865-4868-91dd-d6cfbbbc0652",
@@ -15230,14 +15230,14 @@
   {
     "id": "a6725722-e1b6-4cb7-b053-a235f1271072",
     "titulo": "Fantasmagoria e Primeiros Poemas de Lewis Carroll",
-    "autor": "",
+    "autor": "Lewis Carroll",
     "narrador": "",
     "genero": "",
     "duracao": "1h 14min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/a6725722-e1b6-4cb7-b053-a235f1271072.jpg",
-    "descricao": "Lewis Carroll"
+    "descricao": ""
   },
   {
     "id": "70b9e9f8-365b-4089-9b53-48c780744332",
@@ -15254,62 +15254,62 @@
   {
     "id": "a54d8ff9-39c9-4acc-a74d-f8d6fde318d5",
     "titulo": "Fogo e Sangue",
-    "autor": "",
+    "autor": "George R. R. Martin",
     "narrador": "",
     "genero": "",
     "duracao": "29h 54min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/a54d8ff9-39c9-4acc-a74d-f8d6fde318d5.jpg",
-    "descricao": "George R. R. Martin"
+    "descricao": ""
   },
   {
     "id": "107a6fb5-4ed7-48f2-915f-995b94ec9500",
     "titulo": "Fome Azul",
-    "autor": "",
+    "autor": "Viola Di Grado",
     "narrador": "",
     "genero": "",
     "duracao": "5h 15min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/107a6fb5-4ed7-48f2-915f-995b94ec9500.jpg",
-    "descricao": "Viola Di Grado"
+    "descricao": ""
   },
   {
     "id": "ceba5854-113a-42b6-beb4-f8b70b0018cf",
     "titulo": "Formaturas Infernais",
-    "autor": "",
+    "autor": "Meg Cabot, Stephenie Meyer, Kim Harrison, Michele Jaffe, Lauren Myracle",
     "narrador": "",
     "genero": "",
     "duracao": "6h 54min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/ceba5854-113a-42b6-beb4-f8b70b0018cf.jpg",
-    "descricao": "Meg Cabot e outras autoras"
+    "descricao": ""
   },
   {
     "id": "f2ccc129-0c09-493d-9667-4f86a25c6da8",
     "titulo": "Forrest Gump",
-    "autor": "",
+    "autor": "Winston Groom",
     "narrador": "",
     "genero": "",
     "duracao": "7h 42min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f2ccc129-0c09-493d-9667-4f86a25c6da8.jpg",
-    "descricao": "Winston Groom"
+    "descricao": ""
   },
   {
     "id": "8c2495ea-613b-46b5-957a-294f30cb575b",
     "titulo": "Frankenstein",
-    "autor": "",
+    "autor": "Mary Shelley",
     "narrador": "",
     "genero": "",
     "duracao": "8h 42min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/8c2495ea-613b-46b5-957a-294f30cb575b.jpg",
-    "descricao": "Mary Shelley"
+    "descricao": ""
   },
   {
     "id": "b3a066cf-f734-4bef-acee-41271bfdda57",
@@ -15350,26 +15350,26 @@
   {
     "id": "cdd64772-19f0-442a-ac33-92e532d1073c",
     "titulo": "Garota Exemplar",
-    "autor": "",
+    "autor": "Gillian Flynn",
     "narrador": "",
     "genero": "",
     "duracao": "19h 28min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/cdd64772-19f0-442a-ac33-92e532d1073c.jpg",
-    "descricao": "Gillian Flynn"
+    "descricao": ""
   },
   {
     "id": "5e173fc1-6446-4471-b9bd-e745c61be09f",
     "titulo": "Good Omens Belas Maldições",
-    "autor": "",
+    "autor": "Neil Gaiman, Terry Pratchett",
     "narrador": "",
     "genero": "",
     "duracao": "12h 37min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/5e173fc1-6446-4471-b9bd-e745c61be09f.jpg",
-    "descricao": "Neil Gaiman"
+    "descricao": ""
   },
   {
     "id": "172e21e6-92e9-4aed-bfbc-7bec207151a9",
@@ -15422,50 +15422,50 @@
   {
     "id": "fc138760-7e30-4f0e-ad93-275455088c6a",
     "titulo": "H.P. Lovecraft: Narrativas de Horror",
-    "autor": "",
+    "autor": "H. P. Lovecraft",
     "narrador": "",
     "genero": "Art",
     "duracao": "23min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/fc138760-7e30-4f0e-ad93-275455088c6a.jpg",
-    "descricao": "A prosa ficcional de H. P. Lovecraft é um mar de fantasia e pesadelo. Criaturas assombradas se espreitam no escuro, em casas abandonadas, igrejas e até mesmo nos sonhos. Porém elas não surgem do nada, o autor ambienta seus leitores em cenários oníricos, por vezes psicodélicos, onde descrições cósmicas são feitas por meio de uma geometria não tradicional, permeadas de uma sinestesia frenética: os cheiros, os ângulos, as cores, o tato, tudo contribui para engajar o leitor em sua atmosfera sufocante e tenebrosa. Nessa coletânea de contos haverá cultos antigos, cerimônias aterradoras, seres maléficos, aventuras em recantos sombrios e remotos do cosmo e do mundo dos sonhos. Loucura e medo andam lado a lado e o horror de Lovecraft promete afetar a sensibilidade até mesmo dos mais assíduos fãs de terror clássico."
+    "descricao": "<p>A prosa ficcional de H. P. Lovecraft é um mar de fantasia e pesadelo. Criaturas assombradas se espreitam no escuro, em casas abandonadas, igrejas e até mesmo nos sonhos. Porém elas não surgem do nada, o autor ambienta seus leitores em cenários oníricos, por vezes psicodélicos, onde descrições cósmicas são feitas por meio de uma geometria não tradicional, permeadas de uma sinestesia frenética: os cheiros, os ângulos, as cores, o tato, tudo contribui para engajar o leitor em sua atmosfera sufocante e tenebrosa. Nessa coletânea de contos haverá cultos antigos, cerimônias aterradoras, seres maléficos, aventuras em recantos sombrios e remotos do cosmo e do mundo dos sonhos. Loucura e medo andam lado a lado e o horror de Lovecraft promete afetar a sensibilidade até mesmo dos mais assíduos fãs de terror clássico.</p>"
   },
   {
     "id": "a3763caa-29af-4378-b87f-e51b95b1f484",
     "titulo": "Hiroshima",
-    "autor": "",
+    "autor": "John Hersey",
     "narrador": "",
     "genero": "",
     "duracao": "6h 02min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/a3763caa-29af-4378-b87f-e51b95b1f484.jpg",
-    "descricao": "John Hersey"
+    "descricao": ""
   },
   {
     "id": "5c75aa55-eae9-4c3c-a606-5225495d736c",
     "titulo": "História da Riqueza no Brasil",
-    "autor": "",
+    "autor": "Jorge Caldeira",
     "narrador": "",
     "genero": "",
     "duracao": "25h 56min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/5c75aa55-eae9-4c3c-a606-5225495d736c.jpg",
-    "descricao": "Jorge Caldeira"
+    "descricao": ""
   },
   {
     "id": "3be48eb4-59b2-470e-80c9-ed287c10f909",
     "titulo": "Histórias de Transformação",
-    "autor": "",
+    "autor": "Osho",
     "narrador": "",
     "genero": "",
     "duracao": "5h 21min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/3be48eb4-59b2-470e-80c9-ed287c10f909.jpg",
-    "descricao": "Osho"
+    "descricao": ""
   },
   {
     "id": "e615c74d-10e6-406b-8bff-400f50a2ae34",
@@ -15482,26 +15482,26 @@
   {
     "id": "346f54f0-5f62-4410-97de-f9a9b9fd39eb",
     "titulo": "Identidades Cruzadas",
-    "autor": "",
+    "autor": "Harlan Coben",
     "narrador": "",
     "genero": "",
     "duracao": "10h 26min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/346f54f0-5f62-4410-97de-f9a9b9fd39eb.jpg",
-    "descricao": "Harlan Coben"
+    "descricao": ""
   },
   {
     "id": "cfe52c24-6ec9-4b7d-b153-45e1a1afc4fa",
     "titulo": "Jane Eyre",
-    "autor": "",
+    "autor": "Charlotte Brontë",
     "narrador": "",
     "genero": "",
     "duracao": "23h 05min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/cfe52c24-6ec9-4b7d-b153-45e1a1afc4fa.jpg",
-    "descricao": "Charlotte Brontë"
+    "descricao": ""
   },
   {
     "id": "654fe1a0-3fc6-40e8-b73b-02f4031e7ffd",
@@ -15530,14 +15530,14 @@
   {
     "id": "c5c0263b-71aa-41a8-818c-cd54e6737bf8",
     "titulo": "Kalevala",
-    "autor": "",
+    "autor": "Elias Lönnrot",
     "narrador": "",
     "genero": "",
     "duracao": "5h 45min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/c5c0263b-71aa-41a8-818c-cd54e6737bf8.jpg",
-    "descricao": "Elias Lönnrot"
+    "descricao": ""
   },
   {
     "id": "ded22a2c-454a-4f0e-a3c4-b602a8ae7f06",
@@ -15554,50 +15554,50 @@
   {
     "id": "04c60b19-da0d-45f3-95cf-85e31c9bb937",
     "titulo": "Legado",
-    "autor": "",
+    "autor": "Hugh Howey",
     "narrador": "",
     "genero": "",
     "duracao": "13h 12min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/04c60b19-da0d-45f3-95cf-85e31c9bb937.jpg",
-    "descricao": "Hugh Howey"
+    "descricao": ""
   },
   {
     "id": "6fd75707-807d-45a3-b2a3-965172d90a74",
     "titulo": "Leitura de verão",
-    "autor": "",
+    "autor": "Emily Henry",
     "narrador": "",
     "genero": "",
     "duracao": "11h 16min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/6fd75707-807d-45a3-b2a3-965172d90a74.jpg",
-    "descricao": "Emily Henry"
+    "descricao": ""
   },
   {
     "id": "cf30376b-6b35-4603-9438-9182684366fa",
     "titulo": "Lendários",
-    "autor": "",
+    "autor": "Tracy Deonn",
     "narrador": "",
     "genero": "",
     "duracao": "18h 38min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/cf30376b-6b35-4603-9438-9182684366fa.jpg",
-    "descricao": "Livro 1 - Tracy Deonn"
+    "descricao": "Livro 1"
   },
   {
     "id": "fdc429a1-2888-4ed6-aebb-ba9b388418f6",
     "titulo": "Leopardo Negro, Lobo Vermelho",
-    "autor": "",
+    "autor": "Marlon James",
     "narrador": "",
     "genero": "",
     "duracao": "26h 30min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/fdc429a1-2888-4ed6-aebb-ba9b388418f6.jpg",
-    "descricao": "Marlon James"
+    "descricao": ""
   },
   {
     "id": "56466f90-1b7c-40d3-91e6-c1830408b88f",
@@ -15698,14 +15698,14 @@
   {
     "id": "bb337ee7-7aa3-4ee7-9a43-79949047b56b",
     "titulo": "Longa Pétala de Mar",
-    "autor": "",
+    "autor": "Isabel Allende",
     "narrador": "",
     "genero": "",
     "duracao": "11h 11min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/bb337ee7-7aa3-4ee7-9a43-79949047b56b.jpg",
-    "descricao": "Isabel Allende"
+    "descricao": ""
   },
   {
     "id": "4bd390c4-b401-4c09-98ac-a0b3da0e06fd",
@@ -15746,50 +15746,50 @@
   {
     "id": "f50331f1-7122-4778-8e85-8cef88faf7ce",
     "titulo": "Maze Runner",
-    "autor": "",
+    "autor": "James Dashner",
     "narrador": "",
     "genero": "",
     "duracao": "13h 45min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f50331f1-7122-4778-8e85-8cef88faf7ce.jpg",
-    "descricao": "Correr ou Morrer - James Dashner"
+    "descricao": "Correr ou Morrer"
   },
   {
     "id": "19405172-7a26-424d-a4a7-38768f6be2f5",
-    "titulo": "Melhores Contos de TerrorAltea Villa, Mariana Naime, Víctor Medina",
-    "autor": "",
+    "titulo": "Melhores Contos de Terror",
+    "autor": "Altea Villa",
     "narrador": "",
     "genero": "",
     "duracao": "1h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/19405172-7a26-424d-a4a7-38768f6be2f5.jpg",
-    "descricao": ""
+    "descricao": "<p>Adaptação: Altea Villa. Tradução: Mariana Naime. Ilustrações: Víctor Medina.</p>"
   },
   {
     "id": "d9f86468-73e8-40e1-87ab-af8cd8925f48",
     "titulo": "Memórias de Uma Moça Bem-Comportada",
-    "autor": "",
+    "autor": "Simone de Beauvoir",
     "narrador": "",
     "genero": "",
     "duracao": "17h 25min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/d9f86468-73e8-40e1-87ab-af8cd8925f48.jpg",
-    "descricao": "Simone de Beauvoir"
+    "descricao": ""
   },
   {
     "id": "59231e8e-9c18-4e3a-86c5-cfe1e9b2fe55",
     "titulo": "Memórias do Subsolo",
-    "autor": "",
+    "autor": "Fiódor Dostoiévski",
     "narrador": "",
     "genero": "",
     "duracao": "6h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/59231e8e-9c18-4e3a-86c5-cfe1e9b2fe55.jpg",
-    "descricao": "Fiódor Dostoiévski"
+    "descricao": ""
   },
   {
     "id": "c8f6803d-f4b1-490b-9fc2-e665870c4c5b",
@@ -15818,26 +15818,26 @@
   {
     "id": "bbd6dddf-36c8-48d7-a1f7-f2b9ef9f05f2",
     "titulo": "Mil Vezes Amor",
-    "autor": "",
+    "autor": "Lynn Painter",
     "narrador": "",
     "genero": "",
     "duracao": "7h 19min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/bbd6dddf-36c8-48d7-a1f7-f2b9ef9f05f2.jpg",
-    "descricao": "Lynn Painter"
+    "descricao": ""
   },
   {
     "id": "3f9ce3bf-14a2-4fc3-a0f3-74073b6e466e",
     "titulo": "Minha Sombria Vanessa",
-    "autor": "",
+    "autor": "Kate Elizabeth Russell",
     "narrador": "",
     "genero": "",
     "duracao": "15h 50min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/3f9ce3bf-14a2-4fc3-a0f3-74073b6e466e.jpg",
-    "descricao": "Kate Elizabeth Russell"
+    "descricao": ""
   },
   {
     "id": "44e8be57-d5c8-4c88-874c-5ed97e6bf33b",
@@ -15854,14 +15854,14 @@
   {
     "id": "208aab57-435d-496c-87cf-5f660c49b5eb",
     "titulo": "Mitologia Nórdica",
-    "autor": "",
+    "autor": "Neil Gaiman",
     "narrador": "",
     "genero": "",
     "duracao": "8h 16min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/208aab57-435d-496c-87cf-5f660c49b5eb.jpg",
-    "descricao": "Neil Gaiman"
+    "descricao": ""
   },
   {
     "id": "bb3aa57f-897a-4ffb-8478-53d0c4f50ea5",
@@ -15878,14 +15878,14 @@
   {
     "id": "683ae036-5283-400f-8173-4c177d7d589f",
     "titulo": "Mortos Não Contam Segredos",
-    "autor": "",
+    "autor": "Karen M. McManus",
     "narrador": "",
     "genero": "",
     "duracao": "9h 15min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/683ae036-5283-400f-8173-4c177d7d589f.jpg",
-    "descricao": "Karen M. McManus"
+    "descricao": ""
   },
   {
     "id": "3a1cd1ac-34dc-458f-975a-488ebadd8286",
@@ -15902,38 +15902,38 @@
   {
     "id": "1cc71e6c-74af-404f-8d47-1bbfefd6b46f",
     "titulo": "Muito Além do Infinito",
-    "autor": "",
+    "autor": "Jill Mansell",
     "narrador": "",
     "genero": "",
     "duracao": "13h 29min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1cc71e6c-74af-404f-8d47-1bbfefd6b46f.jpg",
-    "descricao": "Jill Mansell"
+    "descricao": ""
   },
   {
     "id": "55b1a1ec-0c8c-4b37-ad93-6c37cd5b8dd0",
     "titulo": "Mulheres de Minha Alma",
-    "autor": "",
+    "autor": "Isabel Allende",
     "narrador": "",
     "genero": "",
     "duracao": "3h 30min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/55b1a1ec-0c8c-4b37-ad93-6c37cd5b8dd0.jpg",
-    "descricao": " Isabel Allende"
+    "descricao": ""
   },
   {
     "id": "845894df-d56c-47fd-ba06-facfe3b1a86d",
     "titulo": "Mundo em Caos",
-    "autor": "",
+    "autor": "Patrick Ness",
     "narrador": "",
     "genero": "",
     "duracao": "13h 36min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/845894df-d56c-47fd-ba06-facfe3b1a86d.jpg",
-    "descricao": "Patrick Ness"
+    "descricao": ""
   },
   {
     "id": "6ab7755b-07ef-4fca-a51d-32938113d340",
@@ -15950,38 +15950,38 @@
   {
     "id": "709f8177-322e-4f24-bfe5-b6f76db0b7a8",
     "titulo": "Naturalmente Bruxa",
-    "autor": "",
+    "autor": "Gabi Violeta",
     "narrador": "",
     "genero": "",
     "duracao": "4h 22min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/709f8177-322e-4f24-bfe5-b6f76db0b7a8.jpg",
-    "descricao": "Gabi Violeta"
+    "descricao": ""
   },
   {
     "id": "10219f82-3f6f-41f1-99ee-185dfe31269d",
     "titulo": "Natureza Morta",
-    "autor": "",
+    "autor": "Louise Penny",
     "narrador": "",
     "genero": "",
     "duracao": "11h 49min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/10219f82-3f6f-41f1-99ee-185dfe31269d.jpg",
-    "descricao": "Louise Penny (Inspetor Gamache – Livro 1)"
+    "descricao": "Inspetor Gamache – Livro 1"
   },
   {
     "id": "92855a1d-1dc5-41c1-be17-8112e509454d",
     "titulo": "Noite em Caracas",
-    "autor": "",
+    "autor": "Karina Sainz Borgo",
     "narrador": "",
     "genero": "",
     "duracao": "6h 09min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/92855a1d-1dc5-41c1-be17-8112e509454d.jpg",
-    "descricao": "Karina Sainz Borgo"
+    "descricao": ""
   },
   {
     "id": "5cdb66bb-ad94-4e84-9adc-e5fc04d8f9bc",
@@ -15998,14 +15998,14 @@
   {
     "id": "cdf60177-da78-4dee-be26-0b4f5417ef79",
     "titulo": "Não me Abandone Jamais",
-    "autor": "",
+    "autor": "Kazuo Ishiguro",
     "narrador": "",
     "genero": "",
     "duracao": "10h 49min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/cdf60177-da78-4dee-be26-0b4f5417ef79.jpg",
-    "descricao": "Kazuo Ishiguro"
+    "descricao": ""
   },
   {
     "id": "9e78723b-686e-4d8c-adf6-15999d86767e",
@@ -16034,19 +16034,19 @@
   {
     "id": "12ae53b9-dcd9-4fd1-93bc-3857d7fae8ef",
     "titulo": "O Amor nos Tempos do Cólera",
-    "autor": "",
+    "autor": "Gabriel García Márquez",
     "narrador": "",
     "genero": "",
     "duracao": "13h 08min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/12ae53b9-dcd9-4fd1-93bc-3857d7fae8ef.jpg",
-    "descricao": "Gabriel García Márquez"
+    "descricao": ""
   },
   {
     "id": "da4e7a2b-f0c3-442b-aa67-efb4b032e675",
     "titulo": "O Analista de Bagé",
-    "autor": "",
+    "autor": "Luis Fernando Verissimo",
     "narrador": "",
     "genero": "",
     "duracao": "3h 16min",
@@ -16058,14 +16058,14 @@
   {
     "id": "49001088-9a0b-4ff1-bd35-2702777febf5",
     "titulo": "O Andar do Bêbado",
-    "autor": "",
+    "autor": "Leonard Mlodinow",
     "narrador": "",
     "genero": "",
     "duracao": "11h 28min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/49001088-9a0b-4ff1-bd35-2702777febf5.jpg",
-    "descricao": "Leonard Mlodinow"
+    "descricao": ""
   },
   {
     "id": "72f3f955-6fb2-4407-ac30-8ec5bf033281",
@@ -16082,14 +16082,14 @@
   {
     "id": "f0068dbb-573e-4099-ab6f-fb0152cbe654",
     "titulo": "O Avesso da Pele",
-    "autor": "",
+    "autor": "Jeferson Tenório",
     "narrador": "",
     "genero": "",
     "duracao": "5h 10min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/f0068dbb-573e-4099-ab6f-fb0152cbe654.jpg",
-    "descricao": "Jeferson Tenório"
+    "descricao": ""
   },
   {
     "id": "061f5cb6-a461-4e92-ade9-f9400cbb5223",
@@ -16118,50 +16118,50 @@
   {
     "id": "1b130f4f-39e1-4792-b929-adc54ab79472",
     "titulo": "O Caminho do Artista",
-    "autor": "",
+    "autor": "Julia Cameron",
     "narrador": "",
     "genero": "",
     "duracao": "10h 34min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/1b130f4f-39e1-4792-b929-adc54ab79472.jpg",
-    "descricao": "Julia Cameron"
+    "descricao": ""
   },
   {
     "id": "692b5b0a-edfc-4eb9-8065-e400a3b8edca",
     "titulo": "O Canto mais Escuro da Floresta",
-    "autor": "",
+    "autor": "Holly Black",
     "narrador": "",
     "genero": "",
     "duracao": "9h 59min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/692b5b0a-edfc-4eb9-8065-e400a3b8edca.jpg",
-    "descricao": "Holly Black"
+    "descricao": ""
   },
   {
     "id": "6c616031-0493-49dc-9732-6c3b405a9e59",
     "titulo": "O Caso de Charles Dexter Ward",
-    "autor": "",
+    "autor": "H. P. Lovecraft",
     "narrador": "",
     "genero": "Fiction",
     "duracao": "6h 41min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/6c616031-0493-49dc-9732-6c3b405a9e59.jpg",
-    "descricao": "Howard Phillips Lovecraft, nascido em Providence, Rhode Island (1890-1937), interessava-se pela ciência e suas conquistas modernas e pelo ocultismo. Tão cultuado como Edgar Allan Poe, é autor de admiráveis histórias de terror e sobrenatural que influenciaram decisivamente o desenvolvimento da science fiction. Além deste \"O caso de Charles Dexter Ward\", a história de um jovem interessado em arqueologia que literalmente mergulha num passado de magia negra), publicou, entre outros, The Tomb, The Lurking Fear, The Cream-Quest of Unknown Kadath e The Doom that Came to Sarnath."
+    "descricao": "<p>Howard Phillips Lovecraft, nascido em Providence, Rhode Island (1890-1937), interessava-se pela ciência e suas conquistas modernas e pelo ocultismo. Tão cultuado como Edgar Allan Poe, é autor de admiráveis histórias de terror e sobrenatural que influenciaram decisivamente o desenvolvimento da science fiction. Além deste \"O caso de Charles Dexter Ward\", a história de um jovem interessado em arqueologia que literalmente mergulha num passado de magia negra), publicou, entre outros, The Tomb, The Lurking Fear, The Cream-Quest of Unknown Kadath e The Doom that Came to Sarnath.</p>"
   },
   {
     "id": "e3c122f0-a188-4a54-888c-5a1504a7cc4c",
     "titulo": "O Caçador de Pipas",
-    "autor": "",
+    "autor": "Khaled Hosseini",
     "narrador": "",
     "genero": "",
     "duracao": "14h 32min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/e3c122f0-a188-4a54-888c-5a1504a7cc4c.jpg",
-    "descricao": "Khaled Hosseini"
+    "descricao": ""
   },
   {
     "id": "461869cf-fa77-4980-8193-1b611ff89fbe",
@@ -16214,14 +16214,14 @@
   {
     "id": "7b945af0-35d1-4b2e-a833-c192d322ab2e",
     "titulo": "O Cálice dos Deuses",
-    "autor": "",
+    "autor": "Rick Riordan",
     "narrador": "",
     "genero": "",
     "duracao": "5h 59min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/7b945af0-35d1-4b2e-a833-c192d322ab2e.jpg",
-    "descricao": "Rick Riordan"
+    "descricao": ""
   },
   {
     "id": "ae23a809-ee6c-45ad-aa31-d2a18a1ae5da",
@@ -16310,14 +16310,14 @@
   {
     "id": "2b7a9776-aeca-4275-8751-ce4a61b4c03c",
     "titulo": "O Espião e o Traidor",
-    "autor": "",
+    "autor": "Ben Macintyre",
     "narrador": "",
     "genero": "",
     "duracao": "15h 19min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/2b7a9776-aeca-4275-8751-ce4a61b4c03c.jpg",
-    "descricao": "Ben Macintyre"
+    "descricao": ""
   },
   {
     "id": "4fb375b9-af7f-407b-873b-4d0f666a5a55",
@@ -16334,14 +16334,14 @@
   {
     "id": "263b47b2-b831-4edf-8fcd-285940a95fd2",
     "titulo": "O exorcismo da minha melhor amiga",
-    "autor": "",
+    "autor": "Grady Hendrix",
     "narrador": "",
     "genero": "",
     "duracao": "10h 58min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/263b47b2-b831-4edf-8fcd-285940a95fd2.jpg",
-    "descricao": "Grady Hendrix"
+    "descricao": ""
   },
   {
     "id": "0b1f71a3-a58e-4bd9-a7f3-31006a8c5456",
@@ -16358,26 +16358,26 @@
   {
     "id": "044a43ac-2c7e-4721-a797-cbf1a80ba90b",
     "titulo": "O Gato Que Amava Livros",
-    "autor": "",
+    "autor": "Sosuke Natsukawa",
     "narrador": "",
     "genero": "",
     "duracao": "4h 47min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/044a43ac-2c7e-4721-a797-cbf1a80ba90b.jpg",
-    "descricao": "Sosuke Natsukawa"
+    "descricao": ""
   },
   {
     "id": "670d5b93-ffdd-4c6b-974c-2523176daa9e",
     "titulo": "O Grande Divórcio",
-    "autor": "",
+    "autor": "C. S. Lewis",
     "narrador": "",
     "genero": "",
     "duracao": "4h 15min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/670d5b93-ffdd-4c6b-974c-2523176daa9e.jpg",
-    "descricao": "C. S. Lewis"
+    "descricao": ""
   },
   {
     "id": "936bb259-a430-4092-b3c8-df0174f7831b",
@@ -16418,14 +16418,14 @@
   {
     "id": "864dc475-4c80-4180-ba63-4f57f8d22842",
     "titulo": "O Homem Bicentenário",
-    "autor": "",
+    "autor": "Isaac Asimov",
     "narrador": "",
     "genero": "",
     "duracao": "1h 46min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/864dc475-4c80-4180-ba63-4f57f8d22842.jpg",
-    "descricao": "Isaac Asimov"
+    "descricao": ""
   },
   {
     "id": "333052b5-574f-4d52-b2c4-a55347316fdf",
@@ -18230,26 +18230,26 @@
   {
     "id": "518da293-0d63-4a46-a836-9d35e2e726c8",
     "titulo": "A Vida Invisível de Addie LaRue",
-    "autor": "",
+    "autor": "V. E. Schwab",
     "narrador": "",
     "genero": "",
     "duracao": "39h 20min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/518da293-0d63-4a46-a836-9d35e2e726c8.jpg",
-    "descricao": "V. E. Schwab"
+    "descricao": ""
   },
   {
     "id": "7728b6b9-2853-4816-8c8d-4f54e13a0846",
     "titulo": "A Pessoa Certa é Você",
-    "autor": "",
+    "autor": "Sheleana Aiyana",
     "narrador": "",
     "genero": "",
     "duracao": "18h 40min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/7728b6b9-2853-4816-8c8d-4f54e13a0846.jpg",
-    "descricao": "Sheleana Aiyana"
+    "descricao": ""
   },
   {
     "id": "66b2e753-d912-4159-83c5-a522e4c93b09",
@@ -18266,50 +18266,50 @@
   {
     "id": "3d212499-c1ed-45f9-80e7-86aa0796f5a9",
     "titulo": "Dez Passos para Alcançar seus Sonhos",
-    "autor": "",
+    "autor": "Adriana Queiróz",
     "narrador": "",
     "genero": "",
     "duracao": "9h 46min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/3d212499-c1ed-45f9-80e7-86aa0796f5a9.jpg",
-    "descricao": "Adriana Queiróz"
+    "descricao": ""
   },
   {
     "id": "02772917-422a-4828-bda9-ade83dd9cc76",
     "titulo": "Expiração",
-    "autor": "",
+    "autor": "Ted Chiang",
     "narrador": "",
     "genero": "",
     "duracao": "24h 22min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/02772917-422a-4828-bda9-ade83dd9cc76.jpg",
-    "descricao": "Ted Chiang"
+    "descricao": ""
   },
   {
     "id": "ebf6994d-561d-4e0e-af48-f1d4270b96fa",
     "titulo": "Infância",
-    "autor": "",
+    "autor": "Graciliano Ramos",
     "narrador": "",
     "genero": "",
     "duracao": "16h 33min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/ebf6994d-561d-4e0e-af48-f1d4270b96fa.jpg",
-    "descricao": "Graciliano Ramos"
+    "descricao": ""
   },
   {
     "id": "c33e1cc3-bdf7-425e-968d-3f6c4a52c922",
     "titulo": "Depois Dos Quinze",
-    "autor": "",
+    "autor": "Bruna Vieira",
     "narrador": "",
     "genero": "",
     "duracao": "9h 07min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/c33e1cc3-bdf7-425e-968d-3f6c4a52c922.jpg",
-    "descricao": "Bruna Vieira"
+    "descricao": ""
   },
   {
     "id": "d0dbf814-ef4b-4b5a-80ec-9c433d4fa552",
@@ -18362,26 +18362,26 @@
   {
     "id": "23ff2f7b-86f9-4997-bde6-3709a7ad3fd4",
     "titulo": "A Arte da Guerra",
-    "autor": "",
+    "autor": "Sun Tzu",
     "narrador": "",
     "genero": "",
     "duracao": "5h 04min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/23ff2f7b-86f9-4997-bde6-3709a7ad3fd4.jpg",
-    "descricao": "Sun Tzu"
+    "descricao": ""
   },
   {
     "id": "195f31b4-f7e0-4243-87b0-8bb391443421",
     "titulo": "Além da Magia",
-    "autor": "",
+    "autor": "Tom Felton",
     "narrador": "",
     "genero": "",
     "duracao": "18h 56min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/195f31b4-f7e0-4243-87b0-8bb391443421.jpg",
-    "descricao": "Tom Felton"
+    "descricao": ""
   },
   {
     "id": "573766f8-45ee-441e-9b0c-3b5dd866f9dd",
@@ -18410,7 +18410,7 @@
   {
     "id": "ccbae4e4-5c39-4a62-b4ae-f54af89baf43",
     "titulo": "Harry Potter: O livro de receitas oficial",
-    "autor": "",
+    "autor": "Joanna Farrow",
     "narrador": "",
     "genero": "",
     "duracao": "0min",
@@ -18866,14 +18866,14 @@
   {
     "id": "0327acba-7386-4102-91e0-66769b4defeb",
     "titulo": "Cisnes Selvagens",
-    "autor": "",
+    "autor": "Jung Chang",
     "narrador": "",
     "genero": "",
     "duracao": "50h 32min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/0327acba-7386-4102-91e0-66769b4defeb.jpg",
-    "descricao": "Tres Filhas da China - Jung Chang"
+    "descricao": "Três Filhas da China"
   },
   {
     "id": "9bbcc635-9746-414a-89f9-2a347c97c705",
@@ -18938,14 +18938,14 @@
   {
     "id": "0073f5cf-9ffb-4c38-a8be-5d0c946f9c86",
     "titulo": "Contos que curam",
-    "autor": "",
+    "autor": "Claudine Bernardes",
     "narrador": "",
     "genero": "",
     "duracao": "14h 52min",
     "serie": "",
     "adicionado_em": "2025-07-26",
     "capa": "capas/0073f5cf-9ffb-4c38-a8be-5d0c946f9c86.jpg",
-    "descricao": "Claudine Bernardes"
+    "descricao": ""
   },
   {
     "id": "15f08f1c-5e07-4b49-9278-edbff69a8f4f",
