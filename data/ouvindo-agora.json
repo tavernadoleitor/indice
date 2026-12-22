@@ -192,16 +192,10 @@
     "capitulo": "8h 19min ouvidos"
   },
   {
-    "id": "5b9e4abb-9e73-4239-9276-acc924eec23a",
-    "usuario": "Ouvinte",
-    "progresso": 14,
-    "capitulo": "4h 28min ouvidos"
-  },
-  {
     "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
     "usuario": "Ouvinte",
     "progresso": 59,
-    "capitulo": "14h 35min ouvidos"
+    "capitulo": "14h 40min ouvidos"
   },
   {
     "id": "6bf692de-85a3-435a-91f5-22f1aff6b171",
@@ -214,5 +208,17 @@
     "usuario": "Ouvinte",
     "progresso": 11,
     "capitulo": "3h 06min ouvidos"
+  },
+  {
+    "id": "5b9e4abb-9e73-4239-9276-acc924eec23a",
+    "usuario": "Ouvinte",
+    "progresso": 14,
+    "capitulo": "4h 29min ouvidos"
+  },
+  {
+    "id": "e2166509-46c1-4322-86c2-e4f017ecdc81",
+    "usuario": "matheuslindemberg",
+    "progresso": 0,
+    "capitulo": "Em reproducao"
   }
 ]
