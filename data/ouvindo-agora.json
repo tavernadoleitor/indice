@@ -27,12 +27,18 @@
     "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
     "usuario": "Ouvinte",
     "progresso": 7,
-    "capitulo": "2h 10min ouvidos"
+    "capitulo": "2h 15min ouvidos"
   },
   {
     "id": "ef150fdb-33b7-410a-9c76-c2139b4b425b",
     "usuario": "bt.teste",
     "progresso": 68,
     "capitulo": "26h 50min ouvidos"
+  },
+  {
+    "id": "7c2e488b-911e-42e5-ac31-940ba94fda70",
+    "usuario": "pa.fernandokugi",
+    "progresso": 30,
+    "capitulo": "8h 12min ouvidos"
   }
 ]
