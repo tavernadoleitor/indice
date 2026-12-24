@@ -86,13 +86,19 @@
   {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "Ouvinte",
-    "progresso": 36,
-    "capitulo": "3h 08min ouvidos"
+    "progresso": 37,
+    "capitulo": "3h 13min ouvidos"
   },
   {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "Ouvinte",
     "progresso": 9,
     "capitulo": "50min ouvidos"
+  },
+  {
+    "id": "d5218a51-6d79-45b7-9f4b-ceb065b9734b",
+    "usuario": "Ouvinte",
+    "progresso": 95,
+    "capitulo": "23h 25min ouvidos"
   }
 ]
