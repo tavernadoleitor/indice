@@ -2,8 +2,8 @@
   {
     "id": "47ccfb34-4754-494e-9ad1-79e1e26f1e33",
     "usuario": "pa.teste2",
-    "progresso": 12,
-    "capitulo": "1h 27min ouvidos"
+    "progresso": 13,
+    "capitulo": "1h 32min ouvidos"
   },
   {
     "id": "b5a263f3-ca4d-4c07-83e8-638bf8082f82",
@@ -22,5 +22,11 @@
     "usuario": "Ouvinte",
     "progresso": 82,
     "capitulo": "31h 21min ouvidos"
+  },
+  {
+    "id": "5c6e6ae3-080f-4a63-885e-c3e350e793ca",
+    "usuario": "Ouvinte",
+    "progresso": 17,
+    "capitulo": "4h 50min ouvidos"
   }
 ]
