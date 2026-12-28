@@ -108,12 +108,6 @@
     "capitulo": "Em reproducao"
   },
   {
-    "id": "e2902bb6-105b-459e-869b-304bfad47e13",
-    "usuario": "Ouvinte",
-    "progresso": 77,
-    "capitulo": "13h 46min ouvidos"
-  },
-  {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "yt.teste",
     "progresso": 100,
@@ -145,9 +139,9 @@
   },
   {
     "id": "9050c4d6-88d5-4897-887c-940553f77ab4",
-    "usuario": "Ouvinte",
-    "progresso": 4,
-    "capitulo": "21min ouvidos"
+    "usuario": "bt.Barbaratoff",
+    "progresso": 1,
+    "capitulo": "8min ouvidos"
   },
   {
     "id": "2bc8530b-ee7e-412e-9c20-9deee58d44cb",
@@ -183,6 +177,12 @@
     "id": "44e8be57-d5c8-4c88-874c-5ed97e6bf33b",
     "usuario": "pa.teste2",
     "progresso": 44,
-    "capitulo": "5h 37min ouvidos"
+    "capitulo": "5h 42min ouvidos"
+  },
+  {
+    "id": "e2902bb6-105b-459e-869b-304bfad47e13",
+    "usuario": "bt.lagaresgisele",
+    "progresso": 77,
+    "capitulo": "13h 46min ouvidos"
   }
 ]
