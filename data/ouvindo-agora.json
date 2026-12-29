@@ -194,8 +194,8 @@
   {
     "id": "9050c4d6-88d5-4897-887c-940553f77ab4",
     "usuario": "yt.teste",
-    "progresso": 46,
-    "capitulo": "4h 31min ouvidos"
+    "progresso": 47,
+    "capitulo": "4h 36min ouvidos"
   },
   {
     "id": "f4f13251-f1cf-46af-b201-ece509e9eace",
@@ -214,5 +214,11 @@
     "usuario": "yt.teste",
     "progresso": 0,
     "capitulo": "3min ouvidos"
+  },
+  {
+    "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
+    "usuario": "Ouvinte",
+    "progresso": 66,
+    "capitulo": "21h 28min ouvidos"
   }
 ]
