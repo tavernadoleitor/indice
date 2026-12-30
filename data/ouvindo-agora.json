@@ -164,14 +164,8 @@
   {
     "id": "c1565630-6451-41d4-bb30-f002c43f5d62",
     "usuario": "Ouvinte",
-    "progresso": 92,
-    "capitulo": "30h 03min ouvidos"
-  },
-  {
-    "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
-    "usuario": "Ouvinte",
-    "progresso": 18,
-    "capitulo": "5h 55min ouvidos"
+    "progresso": 93,
+    "capitulo": "30h 08min ouvidos"
   },
   {
     "id": "d10f716c-a260-4ede-8eea-48287afffe71",
@@ -183,24 +177,30 @@
     "id": "aae32722-31e1-4cd1-b602-73d5336b18a9",
     "usuario": "Ouvinte",
     "progresso": 56,
-    "capitulo": "13h 38min ouvidos"
+    "capitulo": "13h 43min ouvidos"
   },
   {
     "id": "a7d634a3-db12-42f2-a0a7-a9da05c8d9bc",
     "usuario": "Ouvinte",
     "progresso": 80,
-    "capitulo": "10h 56min ouvidos"
+    "capitulo": "11h 02min ouvidos"
   },
   {
     "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
     "usuario": "Ouvinte",
-    "progresso": 23,
-    "capitulo": "2h 03min ouvidos"
+    "progresso": 24,
+    "capitulo": "2h 08min ouvidos"
   },
   {
     "id": "d44909b3-e54a-4d5b-b5fc-c59d629c9785",
     "usuario": "pa.thiagoags",
     "progresso": 93,
-    "capitulo": "28h 17min ouvidos"
+    "capitulo": "28h 22min ouvidos"
+  },
+  {
+    "id": "b44b34dd-fc54-4f21-8cbe-3c1f260b6d55",
+    "usuario": "Ouvinte",
+    "progresso": 18,
+    "capitulo": "5h 57min ouvidos"
   }
 ]
