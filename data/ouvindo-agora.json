@@ -93,7 +93,7 @@
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "yt.teste",
     "progresso": 50,
-    "capitulo": "6h 04min ouvidos"
+    "capitulo": "6h 09min ouvidos"
   },
   {
     "id": "43ac4c35-87e6-49e9-9283-1dd3c46bf0b7",
@@ -202,11 +202,5 @@
     "usuario": "Ouvinte",
     "progresso": 86,
     "capitulo": "8h 24min ouvidos"
-  },
-  {
-    "id": "d44909b3-e54a-4d5b-b5fc-c59d629c9785",
-    "usuario": "pa.thiagoags",
-    "progresso": 98,
-    "capitulo": "29h 50min ouvidos"
   }
 ]
