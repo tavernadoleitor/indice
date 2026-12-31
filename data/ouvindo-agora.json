@@ -72,12 +72,6 @@
     "capitulo": "21min ouvidos"
   },
   {
-    "id": "166ebba0-7d9f-4976-9c66-9d0b9be7b64a",
-    "usuario": "Ouvinte",
-    "progresso": 46,
-    "capitulo": "4h 03min ouvidos"
-  },
-  {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
     "usuario": "Ouvinte",
     "progresso": 51,
@@ -226,5 +220,11 @@
     "usuario": "Ouvinte",
     "progresso": 73,
     "capitulo": "28h 33min ouvidos"
+  },
+  {
+    "id": "a7d634a3-db12-42f2-a0a7-a9da05c8d9bc",
+    "usuario": "bt.Barbaratoff",
+    "progresso": 63,
+    "capitulo": "8h 38min ouvidos"
   }
 ]
