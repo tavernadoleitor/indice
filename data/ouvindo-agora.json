@@ -172,5 +172,11 @@
     "usuario": "Ouvinte",
     "progresso": 0,
     "capitulo": "Em reproducao"
+  },
+  {
+    "id": "c4ccf65e-08d4-4735-aa64-d35bb820819e",
+    "usuario": "Taberneiro",
+    "progresso": 2,
+    "capitulo": "39min ouvidos"
   }
 ]
