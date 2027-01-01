@@ -19,7 +19,7 @@
   },
   {
     "id": "a3a6a955-76ce-4d63-9561-2532754a5c56",
-    "usuario": "Ouvinte",
+    "usuario": "yt.teste",
     "progresso": 73,
     "capitulo": "7h 10min ouvidos"
   },
@@ -31,7 +31,7 @@
   },
   {
     "id": "4cfa724d-c067-4b1a-baaf-048cb24b42e3",
-    "usuario": "Ouvinte",
+    "usuario": "yt.teste",
     "progresso": 6,
     "capitulo": "40min ouvidos"
   },
@@ -49,13 +49,13 @@
   },
   {
     "id": "ac1874c5-fb0b-4fa0-8f9b-edcbe624bcaf",
-    "usuario": "Ouvinte",
+    "usuario": "yt.teste",
     "progresso": 79,
     "capitulo": "9h 36min ouvidos"
   },
   {
     "id": "c4ccf65e-08d4-4735-aa64-d35bb820819e",
-    "usuario": "Ouvinte",
+    "usuario": "yt.teste",
     "progresso": 4,
     "capitulo": "1h 04min ouvidos"
   },
@@ -67,7 +67,7 @@
   },
   {
     "id": "43ac4c35-87e6-49e9-9283-1dd3c46bf0b7",
-    "usuario": "Ouvinte",
+    "usuario": "yt.teste",
     "progresso": 29,
     "capitulo": "2h 37min ouvidos"
   },
@@ -103,7 +103,7 @@
   },
   {
     "id": "0d3af28e-7841-45d6-9627-4a6cb801db6b",
-    "usuario": "bt.lauriane",
+    "usuario": "Ouvinte",
     "progresso": 81,
     "capitulo": "3h 17min ouvidos"
   },
@@ -176,13 +176,7 @@
   {
     "id": "17947eac-9c4e-4e7c-801d-4d961d107667",
     "usuario": "pa.teste2",
-    "progresso": 96,
-    "capitulo": "4h 44min ouvidos"
-  },
-  {
-    "id": "8c6cf24d-fcf3-41bf-a54e-5708f61ca104",
-    "usuario": "Ouvinte",
-    "progresso": 0,
-    "capitulo": "1min ouvidos"
+    "progresso": 98,
+    "capitulo": "4h 49min ouvidos"
   }
 ]
