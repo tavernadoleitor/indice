@@ -133,7 +133,7 @@
   },
   {
     "id": "c4ccf65e-08d4-4735-aa64-d35bb820819e",
-    "usuario": "Taberneiro",
+    "usuario": "Ouvinte",
     "progresso": 2,
     "capitulo": "39min ouvidos"
   },
@@ -224,13 +224,13 @@
   {
     "id": "5dc0acdd-5413-4945-9965-b17761e0a256",
     "usuario": "pa.teste2",
-    "progresso": 31,
-    "capitulo": "41min ouvidos"
+    "progresso": 40,
+    "capitulo": "54min ouvidos"
   },
   {
     "id": "06b8eebc-6ece-4dc7-ad34-462c9c587d4c",
     "usuario": "yt.teste",
-    "progresso": 2,
-    "capitulo": "6min ouvidos"
+    "progresso": 4,
+    "capitulo": "11min ouvidos"
   }
 ]
